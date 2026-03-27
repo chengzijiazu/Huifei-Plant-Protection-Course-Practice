@@ -1,0 +1,1834 @@
+{
+  "title": "慧飞植保课程模拟试卷-23年",
+  "generatedAt": "2026-03-27T13:05:24.803Z",
+  "notes": [
+    "本文件仅补充知识点解析与权威出处，不写入标准答案键。",
+    "如后续拿到官方答案，可在 correctOptionKey 中补录并重新运行 extract_wjx.js。"
+  ],
+  "questions": [
+    {
+      "questionId": "q2",
+      "number": 1,
+      "prompt": "关于农业无人机存储，描述错误的是（）",
+      "correctOptionKey": "",
+      "explanation": "机体存储题要同时看飞行器本体和残余药液。DJI 手册指出，飞行器适合存放于 -20℃ 至 40℃ 的环境中，而且作业箱、流量计、液泵和软管中不应残留液体；电池则要额外满足干燥、避潮和防过放要求。",
+      "references": [
+        {
+          "title": "DJI AGRAS T40/T20P 用户手册 v1.8",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20240201/T40_T20P_%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C_%E4%B8%AD_v1.8.pdf"
+        },
+        {
+          "title": "T40/T20P 智能飞行电池使用说明 v1.0",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20220316/T40T20P%E6%99%BA%E8%83%BD%E9%A3%9E%E8%A1%8C%E7%94%B5%E6%B1%A0%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8Ev1.0.pdf"
+        }
+      ]
+    },
+    {
+      "questionId": "q3",
+      "number": 2,
+      "prompt": "关于返航描述错误的是（）",
+      "correctOptionKey": "",
+      "explanation": "返航题重点看三个动作：如何触发、返航中还能否人工干预、以及返航高度是否提前设置。DJI 手册写明长按返航键可启动智能返航、短按一次可取消，返航过程中仍可通过遥控器控制高度与速度；同时若视觉或雷达工作条件不满足，返航并不等于一定会自动绕障。",
+      "references": [
+        {
+          "title": "DJI AGRAS T40/T20P 用户手册 v1.8",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20240201/T40_T20P_%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C_%E4%B8%AD_v1.8.pdf"
+        },
+        {
+          "title": "DJI AGRAS T40/T20P 免责声明和安全操作指引 v1.6",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20220419/T40_T20P_%E5%85%8D%E8%B4%A3%E5%A3%B0%E6%98%8E%E5%92%8C%E5%AE%89%E5%85%A8%E6%93%8D%E4%BD%9C%E6%8C%87%E5%BC%95_v1.6_%E4%B8%AD.pdf"
+        }
+      ]
+    },
+    {
+      "questionId": "q4",
+      "number": 3,
+      "prompt": "农业无人机最终产生升力的部件是（）",
+      "correctOptionKey": "",
+      "explanation": "多旋翼最终产生升力的部件仍然是螺旋桨/桨叶，其他部件负责供能、控制或支撑。做这种题时，先区分“直接产生气动力”的部件和“提供能源、控制姿态、承力支撑”的部件。",
+      "references": [
+        {
+          "title": "DJI AGRAS T40/T20P 用户手册 v1.8",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20240201/T40_T20P_%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C_%E4%B8%AD_v1.8.pdf"
+        }
+      ]
+    },
+    {
+      "questionId": "q5",
+      "number": 4,
+      "prompt": "以下需要取得经营许可证的是（）",
+      "correctOptionKey": "",
+      "explanation": "这道题涉及的是经营主体合规而不是单次飞行操纵。慧飞 2020 年的法规梳理提到，2018 年 6 月 1 日起经营性活动曾对应“经营许可证”框架；而当前正式施行的是 2023 年 6 月 28 日发布、2024 年 1 月 1 日施行的《无人驾驶航空器飞行管理暂行条例》，学习时要把旧版“经营许可证”表述和现行“运营合格证/实名登记/飞行活动申请”框架区分开。",
+      "references": [
+        {
+          "title": "植保无人机合法飞行",
+          "url": "https://m.uastc.com/utc_industry/show/448.html"
+        },
+        {
+          "title": "无人驾驶航空器飞行管理暂行条例",
+          "url": "https://www.gov.cn/zhengce/content/202306/content_6888799.htm"
+        }
+      ]
+    },
+    {
+      "questionId": "q6",
+      "number": 5,
+      "prompt": "美国手摇杆模式，右边摇杆向前打时，无人机将会（）",
+      "correctOptionKey": "",
+      "explanation": "摇杆题先确定模式，再映射到俯仰、横滚、偏航和油门四个通道。DJI RC Plus 支持美国手、日本手和中国手，用户手册以美国手（Mode 2）为例：右杆前后控制前后飞行，左杆上下控制升降，左杆左右控制偏航。",
+      "references": [
+        {
+          "title": "DJI AGRAS T40/T20P 用户手册 v1.8",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20240201/T40_T20P_%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C_%E4%B8%AD_v1.8.pdf"
+        },
+        {
+          "title": "如何提升植保作业安全",
+          "url": "https://m.uastc.com/repository_zhibao/show/176.html"
+        }
+      ]
+    },
+    {
+      "questionId": "q7",
+      "number": 6,
+      "prompt": "T系列农业无人机规划地块描述错误的是（）",
+      "correctOptionKey": "",
+      "explanation": "这一类题的核心是“自动规划能力”和“作业前准备”。DJI 手册写到，航线模式可自动执行任务、实时调节喷洒用量、飞行速度、返航高度等参数；慧飞则强调航线规划适应复杂地形、强度更低，但需要提前测量、标定并规避障碍物。",
+      "references": [
+        {
+          "title": "DJI AGRAS T40/T20P 用户手册 v1.8",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20240201/T40_T20P_%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C_%E4%B8%AD_v1.8.pdf"
+        },
+        {
+          "title": "慧飞植保学堂第二期 | 作业模式运用技巧",
+          "url": "https://m.uastc.com/repository_zhibao/show/136.html"
+        }
+      ]
+    },
+    {
+      "questionId": "q8",
+      "number": 7,
+      "prompt": "关于农业无人机部件描述错误的是（）",
+      "correctOptionKey": "",
+      "explanation": "部件类题最好按照飞前检查清单来做。DJI 官方要求螺旋桨无破损且安装牢固，电机清洁无损，视觉系统清洁完好，喷洒系统无堵塞；凡是裂纹、松动、异物、腐蚀或明显变形，都应按异常状态处理。",
+      "references": [
+        {
+          "title": "DJI AGRAS T40/T20P 用户手册 v1.8",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20240201/T40_T20P_%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C_%E4%B8%AD_v1.8.pdf"
+        },
+        {
+          "title": "DJI AGRAS T40/T20P 免责声明和安全操作指引 v1.6",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20220419/T40_T20P_%E5%85%8D%E8%B4%A3%E5%A3%B0%E6%98%8E%E5%92%8C%E5%AE%89%E5%85%A8%E6%93%8D%E4%BD%9C%E6%8C%87%E5%BC%95_v1.6_%E4%B8%AD.pdf"
+        }
+      ]
+    },
+    {
+      "questionId": "q9",
+      "number": 8,
+      "prompt": "关于螺旋桨的问题及其处理方法，错误的是（）",
+      "correctOptionKey": "",
+      "explanation": "桨叶题属于高风险安全题。DJI 要求每次飞行前检查桨叶是否变形、裂纹、破损、是否有异物以及安装是否牢固；变形或破损要及时更换，调参和部分检修前还要求先拆桨，避免误转造成伤害。",
+      "references": [
+        {
+          "title": "DJI AGRAS T40/T20P 用户手册 v1.8",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20240201/T40_T20P_%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C_%E4%B8%AD_v1.8.pdf"
+        },
+        {
+          "title": "DJI AGRAS T40/T20P 免责声明和安全操作指引 v1.6",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20220419/T40_T20P_%E5%85%8D%E8%B4%A3%E5%A3%B0%E6%98%8E%E5%92%8C%E5%AE%89%E5%85%A8%E6%93%8D%E4%BD%9C%E6%8C%87%E5%BC%95_v1.6_%E4%B8%AD.pdf"
+        }
+      ]
+    },
+    {
+      "questionId": "q10",
+      "number": 9,
+      "prompt": "飞行前检查，哪一项对飞行安全影响较小()",
+      "correctOptionKey": "",
+      "explanation": "飞前检查题本质上是在比较不同隐患对可控性的影响。DJI 官方清单要求检查电池电量、遥控链路、螺旋桨与电机、喷洒系统、视觉系统、GNSS/RTK 状态等；凡是会直接影响起飞、悬停、返航或喷洒系统安全的项目，都不能轻视。",
+      "references": [
+        {
+          "title": "DJI AGRAS T40/T20P 用户手册 v1.8",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20240201/T40_T20P_%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C_%E4%B8%AD_v1.8.pdf"
+        },
+        {
+          "title": "DJI AGRAS T40/T20P 免责声明和安全操作指引 v1.6",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20220419/T40_T20P_%E5%85%8D%E8%B4%A3%E5%A3%B0%E6%98%8E%E5%92%8C%E5%AE%89%E5%85%A8%E6%93%8D%E4%BD%9C%E6%8C%87%E5%BC%95_v1.6_%E4%B8%AD.pdf"
+        }
+      ]
+    },
+    {
+      "questionId": "q11",
+      "number": 10,
+      "prompt": "关于AB点作业模式与航线规划作业模式，描述错误的是（）",
+      "correctOptionKey": "",
+      "explanation": "慧飞把这两类模式的差别讲得很直接：AB 点模式简单、高效，但更适合规则田块；航线规划模式适应绝大多数地形、飞手强度更低，但作业前要完整测量并规划，所以准备时间更长。做题时先比较“适用地块”和“准备成本”这两个维度。",
+      "references": [
+        {
+          "title": "慧飞植保学堂第二期 | 作业模式运用技巧",
+          "url": "https://m.uastc.com/repository_zhibao/show/136.html"
+        },
+        {
+          "title": "DJI AGRAS T40/T20P 用户手册 v1.8",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20240201/T40_T20P_%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C_%E4%B8%AD_v1.8.pdf"
+        }
+      ]
+    },
+    {
+      "questionId": "q12",
+      "number": 11,
+      "prompt": "关于AB点作业模式，描述错误的是（）",
+      "correctOptionKey": "",
+      "explanation": "AB 点模式的关键词是“规则田块、快速生成航线、飞手强度低”。慧飞指出，AB 点更适合长方形或正方形地块，航线要和田埂平行；而对于不规则地块，需要切割后与手动作业配合使用。",
+      "references": [
+        {
+          "title": "慧飞植保学堂第二期 | 作业模式运用技巧",
+          "url": "https://m.uastc.com/repository_zhibao/show/136.html"
+        },
+        {
+          "title": "DJI AGRAS T40/T20P 用户手册 v1.8",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20240201/T40_T20P_%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C_%E4%B8%AD_v1.8.pdf"
+        }
+      ]
+    },
+    {
+      "questionId": "q13",
+      "number": 12,
+      "prompt": "关于作业参数，说法错误的是（）",
+      "correctOptionKey": "",
+      "explanation": "这一类题的核心是“自动规划能力”和“作业前准备”。DJI 手册写到，航线模式可自动执行任务、实时调节喷洒用量、飞行速度、返航高度等参数；慧飞则强调航线规划适应复杂地形、强度更低，但需要提前测量、标定并规避障碍物。",
+      "references": [
+        {
+          "title": "DJI AGRAS T40/T20P 用户手册 v1.8",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20240201/T40_T20P_%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C_%E4%B8%AD_v1.8.pdf"
+        },
+        {
+          "title": "慧飞植保学堂第二期 | 作业模式运用技巧",
+          "url": "https://m.uastc.com/repository_zhibao/show/136.html"
+        }
+      ]
+    },
+    {
+      "questionId": "q14",
+      "number": 13,
+      "prompt": "智能飞行电池注意事项，描述错误的是（）",
+      "correctOptionKey": "",
+      "explanation": "电池题的高频规则有三条：充电用官方设备、存放保持干燥并避免暴晒/过放、长期存放要定期维护。DJI 电池说明明确写到，超过 7 天会自动放电到约 60% 便于存储，长期存放建议保持在 40%-60%，并且每隔约 3 个月做一次充放电以保持活性。",
+      "references": [
+        {
+          "title": "T40/T20P 智能飞行电池使用说明 v1.0",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20220316/T40T20P%E6%99%BA%E8%83%BD%E9%A3%9E%E8%A1%8C%E7%94%B5%E6%B1%A0%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8Ev1.0.pdf"
+        },
+        {
+          "title": "DJI AGRAS T40/T20P 用户手册 v1.8",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20240201/T40_T20P_%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C_%E4%B8%AD_v1.8.pdf"
+        }
+      ]
+    },
+    {
+      "questionId": "q15",
+      "number": 14,
+      "prompt": "关于喷洒系统的日常维护工作，描述错误的是（）",
+      "correctOptionKey": "",
+      "explanation": "喷洒题先记三条：配药后过滤再入箱、首次喷洒前校准流量计、作业后及时清洁系统。DJI 手册还特别提醒尽量避免粉剂类农药，配药使用清水并关注药液浓度、喷洒流量、风向风速、温湿度等条件，这些都直接影响喷效和药害风险。",
+      "references": [
+        {
+          "title": "DJI AGRAS T40/T20P 用户手册 v1.8",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20240201/T40_T20P_%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C_%E4%B8%AD_v1.8.pdf"
+        },
+        {
+          "title": "DJI AGRAS T40/T20P 免责声明和安全操作指引 v1.6",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20220419/T40_T20P_%E5%85%8D%E8%B4%A3%E5%A3%B0%E6%98%8E%E5%92%8C%E5%AE%89%E5%85%A8%E6%93%8D%E4%BD%9C%E6%8C%87%E5%BC%95_v1.6_%E4%B8%AD.pdf"
+        },
+        {
+          "title": "有机磷农药中毒",
+          "url": "https://www.hunan.gov.cn/hnszf/xxgk/yjgl/yjzs/201301/t20130108_4694785.html"
+        }
+      ]
+    },
+    {
+      "questionId": "q16",
+      "number": 15,
+      "prompt": "关于T系列农业无人机，下列说法错误的是（）",
+      "correctOptionKey": "",
+      "explanation": "概念题不要把“效率高、自动化程度高”理解成“任何场景都能脱离人操作”。DJI 农业无人机确实具备自动规划、喷洒和播撒能力，但仍要求飞手保持监控、预留返航和绕障高度、在异常情况下人工接管，并在适合的农业场景中使用。",
+      "references": [
+        {
+          "title": "DJI AGRAS T40/T20P 用户手册 v1.8",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20240201/T40_T20P_%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C_%E4%B8%AD_v1.8.pdf"
+        },
+        {
+          "title": "DJI AGRAS T25 产品页",
+          "url": "https://ag.dji.com/t25"
+        },
+        {
+          "title": "无人驾驶航空器飞行管理暂行条例",
+          "url": "https://www.gov.cn/zhengce/content/202306/content_6888799.htm"
+        }
+      ]
+    },
+    {
+      "questionId": "q17",
+      "number": 16,
+      "prompt": "下列关于作业方式描述错误的是（）",
+      "correctOptionKey": "",
+      "explanation": "这一类题的核心是“自动规划能力”和“作业前准备”。DJI 手册写到，航线模式可自动执行任务、实时调节喷洒用量、飞行速度、返航高度等参数；慧飞则强调航线规划适应复杂地形、强度更低，但需要提前测量、标定并规避障碍物。",
+      "references": [
+        {
+          "title": "DJI AGRAS T40/T20P 用户手册 v1.8",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20240201/T40_T20P_%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C_%E4%B8%AD_v1.8.pdf"
+        },
+        {
+          "title": "慧飞植保学堂第二期 | 作业模式运用技巧",
+          "url": "https://m.uastc.com/repository_zhibao/show/136.html"
+        }
+      ]
+    },
+    {
+      "questionId": "q18",
+      "number": 17,
+      "prompt": "民用无人机驾驶员在饮用任何含酒精的液体之后的（）小时之内或处于酒精作用下或者受到任何药物影响及其工作能力对飞行安全造成影响的情况下，不得驾驶无人机",
+      "correctOptionKey": "",
+      "explanation": "这类题考的是航空安全领域长期沿用的保守底线，而不是厂商习惯。民航规则对驾驶员的通用要求一直强调“饮用含酒精饮料后 8 小时内不得履职”，DJI 的安全操作指引也明确要求飞行时不得处于酒精或药物影响之下。",
+      "references": [
+        {
+          "title": "民用航空器驾驶员和地面教员合格审定规则（涉及酒精或药物的违禁行为）",
+          "url": "https://www.caac.gov.cn/PHONE/GLJ_PHONE/XNGLJ/XN_XXGK/XNTYHK/201604/P020160428377236626469.pdf"
+        },
+        {
+          "title": "DJI AGRAS T40/T20P 免责声明和安全操作指引 v1.6",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20220419/T40_T20P_%E5%85%8D%E8%B4%A3%E5%A3%B0%E6%98%8E%E5%92%8C%E5%AE%89%E5%85%A8%E6%93%8D%E4%BD%9C%E6%8C%87%E5%BC%95_v1.6_%E4%B8%AD.pdf"
+        }
+      ]
+    },
+    {
+      "questionId": "q19",
+      "number": 18,
+      "prompt": "关于RTK定位下面说法错误的是（）",
+      "correctOptionKey": "",
+      "explanation": "RTK 题最容易把三件事混在一起：网络 RTK/移动站提供厘米级定位，机载双天线负责测向定向，而遥控器外接 RTK 模块主要用于更精准地打点规划。DJI 手册明确区分了这几种用途，所以判断时要先分清题干讨论的是“飞行器定位/定向”还是“遥控器打点”。",
+      "references": [
+        {
+          "title": "DJI AGRAS T40/T20P 用户手册 v1.8",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20240201/T40_T20P_%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C_%E4%B8%AD_v1.8.pdf"
+        },
+        {
+          "title": "DJI AGRAS T25 产品页",
+          "url": "https://ag.dji.com/t25"
+        }
+      ]
+    },
+    {
+      "questionId": "q20",
+      "number": 19,
+      "prompt": "关于农业无人机桨叶相关操作，描述错误的是（）",
+      "correctOptionKey": "",
+      "explanation": "桨叶题属于高风险安全题。DJI 要求每次飞行前检查桨叶是否变形、裂纹、破损、是否有异物以及安装是否牢固；变形或破损要及时更换，调参和部分检修前还要求先拆桨，避免误转造成伤害。",
+      "references": [
+        {
+          "title": "DJI AGRAS T40/T20P 用户手册 v1.8",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20240201/T40_T20P_%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C_%E4%B8%AD_v1.8.pdf"
+        },
+        {
+          "title": "DJI AGRAS T40/T20P 免责声明和安全操作指引 v1.6",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20220419/T40_T20P_%E5%85%8D%E8%B4%A3%E5%A3%B0%E6%98%8E%E5%92%8C%E5%AE%89%E5%85%A8%E6%93%8D%E4%BD%9C%E6%8C%87%E5%BC%95_v1.6_%E4%B8%AD.pdf"
+        }
+      ]
+    },
+    {
+      "questionId": "q21",
+      "number": 20,
+      "prompt": "下面哪一项是农业无人机正确的用途（）",
+      "correctOptionKey": "",
+      "explanation": "农业无人机的正确应用场景是农田、果园等农业作业环境，而不是广场、道路、人群密集区或敏感设施附近。现行条例对常规农用无人驾驶航空器作业飞行给了专门安排，但前提仍然是适飞空域、清空人员并遵守禁限飞要求。",
+      "references": [
+        {
+          "title": "无人驾驶航空器飞行管理暂行条例",
+          "url": "https://www.gov.cn/zhengce/content/202306/content_6888799.htm"
+        },
+        {
+          "title": "植保无人机合法飞行",
+          "url": "https://m.uastc.com/utc_industry/show/448.html"
+        },
+        {
+          "title": "DJI AGRAS T40/T20P 免责声明和安全操作指引 v1.6",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20220419/T40_T20P_%E5%85%8D%E8%B4%A3%E5%A3%B0%E6%98%8E%E5%92%8C%E5%AE%89%E5%85%A8%E6%93%8D%E4%BD%9C%E6%8C%87%E5%BC%95_v1.6_%E4%B8%AD.pdf"
+        }
+      ]
+    },
+    {
+      "questionId": "q22",
+      "number": 21,
+      "prompt": "下列关于农业无人机描述错误的是（）",
+      "correctOptionKey": "",
+      "explanation": "概念题不要把“效率高、自动化程度高”理解成“任何场景都能脱离人操作”。DJI 农业无人机确实具备自动规划、喷洒和播撒能力，但仍要求飞手保持监控、预留返航和绕障高度、在异常情况下人工接管，并在适合的农业场景中使用。",
+      "references": [
+        {
+          "title": "DJI AGRAS T40/T20P 用户手册 v1.8",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20240201/T40_T20P_%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C_%E4%B8%AD_v1.8.pdf"
+        },
+        {
+          "title": "DJI AGRAS T25 产品页",
+          "url": "https://ag.dji.com/t25"
+        },
+        {
+          "title": "无人驾驶航空器飞行管理暂行条例",
+          "url": "https://www.gov.cn/zhengce/content/202306/content_6888799.htm"
+        }
+      ]
+    },
+    {
+      "questionId": "q23",
+      "number": 22,
+      "prompt": "关于T系列农业无人机的动力系统，下面描述错误的是（）",
+      "correctOptionKey": "",
+      "explanation": "动力系统的判断标准是“能否安全稳定输出”，而不是“还能不能勉强转”。官方飞前清单要求电机清洁无损、无异物卡滞、桨叶安装正确；出现过载、堵转、过温、异常震动或明显损伤时，都应优先排查并停止继续带病作业。",
+      "references": [
+        {
+          "title": "DJI AGRAS T40/T20P 用户手册 v1.8",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20240201/T40_T20P_%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C_%E4%B8%AD_v1.8.pdf"
+        },
+        {
+          "title": "DJI AGRAS T40/T20P 免责声明和安全操作指引 v1.6",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20220419/T40_T20P_%E5%85%8D%E8%B4%A3%E5%A3%B0%E6%98%8E%E5%92%8C%E5%AE%89%E5%85%A8%E6%93%8D%E4%BD%9C%E6%8C%87%E5%BC%95_v1.6_%E4%B8%AD.pdf"
+        }
+      ]
+    },
+    {
+      "questionId": "q24",
+      "number": 23,
+      "prompt": "开启遥控器之后，遥控器发出“滴滴滴”报警音，下列做法错误的是（）",
+      "correctOptionKey": "",
+      "explanation": "遥控器题优先看官方状态说明，不要靠经验猜。DJI 手册列出了开机方法、对频流程和提示音含义，例如低电量、摇杆不在中位、摇杆校准异常都会触发不同告警；出厂时遥控器与飞行器一般已对频，更换遥控器时才需要重新对频。",
+      "references": [
+        {
+          "title": "DJI AGRAS T40/T20P 用户手册 v1.8",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20240201/T40_T20P_%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C_%E4%B8%AD_v1.8.pdf"
+        }
+      ]
+    },
+    {
+      "questionId": "q25",
+      "number": 24,
+      "prompt": "燃油充电站使用过程中，下列哪项操作是错误的（）",
+      "correctOptionKey": "",
+      "explanation": "充电站题优先抓“通风、加油、机油、长期存放”四个关键词。D12000iE 说明书要求在开阔通风环境使用，严禁室内或密闭空间、潮湿环境和运行中加油；首次使用前要先加 SJ 10W-40 机油，长期存放还要按说明排空燃油并做保养。",
+      "references": [
+        {
+          "title": "D12000iE 全能变频充电站（RT）使用说明",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20220316/D12000iE%E5%85%A8%E8%83%BD%E5%8F%98%E9%A2%91%E5%85%85%E7%94%B5%E7%AB%99%EF%BC%88RT%EF%BC%89%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E_%E7%AE%80%E4%B8%AD.pdf"
+        },
+        {
+          "title": "D12000iE 全能变频充电站（ZS）使用说明",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20220316/D12000iE%E5%85%A8%E8%83%BD%E5%8F%98%E9%A2%91%E5%85%85%E7%94%B5%E7%AB%99%EF%BC%88ZS%EF%BC%89%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E_%E7%AE%80%E4%B8%AD.pdf"
+        }
+      ]
+    },
+    {
+      "questionId": "q26",
+      "number": 25,
+      "prompt": "下列关于农业无人机作业描述错误的是（）",
+      "correctOptionKey": "",
+      "explanation": "概念题不要把“效率高、自动化程度高”理解成“任何场景都能脱离人操作”。DJI 农业无人机确实具备自动规划、喷洒和播撒能力，但仍要求飞手保持监控、预留返航和绕障高度、在异常情况下人工接管，并在适合的农业场景中使用。",
+      "references": [
+        {
+          "title": "DJI AGRAS T40/T20P 用户手册 v1.8",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20240201/T40_T20P_%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C_%E4%B8%AD_v1.8.pdf"
+        },
+        {
+          "title": "DJI AGRAS T25 产品页",
+          "url": "https://ag.dji.com/t25"
+        },
+        {
+          "title": "无人驾驶航空器飞行管理暂行条例",
+          "url": "https://www.gov.cn/zhengce/content/202306/content_6888799.htm"
+        }
+      ]
+    },
+    {
+      "questionId": "q27",
+      "number": 26,
+      "prompt": "农业无人机不得在同一个地点长时间停留喷洒，原因不包含的是（）",
+      "correctOptionKey": "",
+      "explanation": "这题建议回到两套原始资料来复核：一套是 DJI 官方用户手册与安全操作指引，另一套是现行法规或慧飞对法规/作业模式的整理。做题时优先判断题干讨论的是设备能力、操作流程还是法规边界，避免把旧版培训说法、当前法规和厂商功能限制混在一起。",
+      "references": [
+        {
+          "title": "DJI AGRAS T40/T20P 用户手册 v1.8",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20240201/T40_T20P_%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C_%E4%B8%AD_v1.8.pdf"
+        },
+        {
+          "title": "无人驾驶航空器飞行管理暂行条例",
+          "url": "https://www.gov.cn/zhengce/content/202306/content_6888799.htm"
+        },
+        {
+          "title": "植保无人机合法飞行",
+          "url": "https://m.uastc.com/utc_industry/show/448.html"
+        }
+      ]
+    },
+    {
+      "questionId": "q28",
+      "number": 27,
+      "prompt": "下列哪种情况可能造成无人机伤人事故（）",
+      "correctOptionKey": "",
+      "explanation": "人身伤害题要抓“清空人群、保持距离、选开阔起降点、不要在机头前方操作”几个原则。慧飞安全文章要求与植保无人机保持 5 米以上安全距离、起降点选择空旷少人的地方、作业前清空区域；DJI 手册也要求面朝机尾操作并远离旋转桨叶与人群。",
+      "references": [
+        {
+          "title": "如何提升植保作业安全",
+          "url": "https://m.uastc.com/repository_zhibao/show/176.html"
+        },
+        {
+          "title": "DJI AGRAS T40/T20P 用户手册 v1.8",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20240201/T40_T20P_%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C_%E4%B8%AD_v1.8.pdf"
+        }
+      ]
+    },
+    {
+      "questionId": "q29",
+      "number": 28,
+      "prompt": "关于摇杆模式，下列描述正确的是（）",
+      "correctOptionKey": "",
+      "explanation": "摇杆题先确定模式，再映射到俯仰、横滚、偏航和油门四个通道。DJI RC Plus 支持美国手、日本手和中国手，用户手册以美国手（Mode 2）为例：右杆前后控制前后飞行，左杆上下控制升降，左杆左右控制偏航。",
+      "references": [
+        {
+          "title": "DJI AGRAS T40/T20P 用户手册 v1.8",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20240201/T40_T20P_%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C_%E4%B8%AD_v1.8.pdf"
+        },
+        {
+          "title": "如何提升植保作业安全",
+          "url": "https://m.uastc.com/repository_zhibao/show/176.html"
+        }
+      ]
+    },
+    {
+      "questionId": "q30",
+      "number": 29,
+      "prompt": "关于T系列农业无人机电机与螺旋桨，描述错误的是（）",
+      "correctOptionKey": "",
+      "explanation": "桨叶题属于高风险安全题。DJI 要求每次飞行前检查桨叶是否变形、裂纹、破损、是否有异物以及安装是否牢固；变形或破损要及时更换，调参和部分检修前还要求先拆桨，避免误转造成伤害。",
+      "references": [
+        {
+          "title": "DJI AGRAS T40/T20P 用户手册 v1.8",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20240201/T40_T20P_%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C_%E4%B8%AD_v1.8.pdf"
+        },
+        {
+          "title": "DJI AGRAS T40/T20P 免责声明和安全操作指引 v1.6",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20220419/T40_T20P_%E5%85%8D%E8%B4%A3%E5%A3%B0%E6%98%8E%E5%92%8C%E5%AE%89%E5%85%A8%E6%93%8D%E4%BD%9C%E6%8C%87%E5%BC%95_v1.6_%E4%B8%AD.pdf"
+        }
+      ]
+    },
+    {
+      "questionId": "q31",
+      "number": 30,
+      "prompt": "下列关于RTK知识，描述错误的是（）",
+      "correctOptionKey": "",
+      "explanation": "RTK 题最容易把三件事混在一起：网络 RTK/移动站提供厘米级定位，机载双天线负责测向定向，而遥控器外接 RTK 模块主要用于更精准地打点规划。DJI 手册明确区分了这几种用途，所以判断时要先分清题干讨论的是“飞行器定位/定向”还是“遥控器打点”。",
+      "references": [
+        {
+          "title": "DJI AGRAS T40/T20P 用户手册 v1.8",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20240201/T40_T20P_%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C_%E4%B8%AD_v1.8.pdf"
+        },
+        {
+          "title": "DJI AGRAS T25 产品页",
+          "url": "https://ag.dji.com/t25"
+        }
+      ]
+    },
+    {
+      "questionId": "q32",
+      "number": 31,
+      "prompt": "无人机准备降落，发现降落点围满群众，以下操作错误的是（）",
+      "correctOptionKey": "",
+      "explanation": "这题建议回到两套原始资料来复核：一套是 DJI 官方用户手册与安全操作指引，另一套是现行法规或慧飞对法规/作业模式的整理。做题时优先判断题干讨论的是设备能力、操作流程还是法规边界，避免把旧版培训说法、当前法规和厂商功能限制混在一起。",
+      "references": [
+        {
+          "title": "DJI AGRAS T40/T20P 用户手册 v1.8",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20240201/T40_T20P_%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C_%E4%B8%AD_v1.8.pdf"
+        },
+        {
+          "title": "无人驾驶航空器飞行管理暂行条例",
+          "url": "https://www.gov.cn/zhengce/content/202306/content_6888799.htm"
+        },
+        {
+          "title": "植保无人机合法飞行",
+          "url": "https://m.uastc.com/utc_industry/show/448.html"
+        }
+      ]
+    },
+    {
+      "questionId": "q33",
+      "number": 32,
+      "prompt": "关于智能飞行电池使用，说法错误的是（）",
+      "correctOptionKey": "",
+      "explanation": "电池题的高频规则有三条：充电用官方设备、存放保持干燥并避免暴晒/过放、长期存放要定期维护。DJI 电池说明明确写到，超过 7 天会自动放电到约 60% 便于存储，长期存放建议保持在 40%-60%，并且每隔约 3 个月做一次充放电以保持活性。",
+      "references": [
+        {
+          "title": "T40/T20P 智能飞行电池使用说明 v1.0",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20220316/T40T20P%E6%99%BA%E8%83%BD%E9%A3%9E%E8%A1%8C%E7%94%B5%E6%B1%A0%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8Ev1.0.pdf"
+        },
+        {
+          "title": "DJI AGRAS T40/T20P 用户手册 v1.8",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20240201/T40_T20P_%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C_%E4%B8%AD_v1.8.pdf"
+        }
+      ]
+    },
+    {
+      "questionId": "q34",
+      "number": 33,
+      "prompt": "关于卫星定位设备的使用，描述错误的是（）",
+      "correctOptionKey": "",
+      "explanation": "RTK 题最容易把三件事混在一起：网络 RTK/移动站提供厘米级定位，机载双天线负责测向定向，而遥控器外接 RTK 模块主要用于更精准地打点规划。DJI 手册明确区分了这几种用途，所以判断时要先分清题干讨论的是“飞行器定位/定向”还是“遥控器打点”。",
+      "references": [
+        {
+          "title": "DJI AGRAS T40/T20P 用户手册 v1.8",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20240201/T40_T20P_%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C_%E4%B8%AD_v1.8.pdf"
+        },
+        {
+          "title": "DJI AGRAS T25 产品页",
+          "url": "https://ag.dji.com/t25"
+        }
+      ]
+    },
+    {
+      "questionId": "q35",
+      "number": 34,
+      "prompt": "将未清洗的农业无人机装入车内并开启内循环，可能会发生下列哪些情况（）",
+      "correctOptionKey": "",
+      "explanation": "农药安全题优先看“人要在上风向、防护装备要齐、沾染后及时清洗、运输要人货分离”。DJI 安全指引明确要求用药时人员处于上风向并佩戴防护用具；慧飞还特别强调植保车辆应优先人货分离，未清洗设备放入同车厢并开启内循环会放大暴露风险。",
+      "references": [
+        {
+          "title": "DJI AGRAS T40/T20P 免责声明和安全操作指引 v1.6",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20220419/T40_T20P_%E5%85%8D%E8%B4%A3%E5%A3%B0%E6%98%8E%E5%92%8C%E5%AE%89%E5%85%A8%E6%93%8D%E4%BD%9C%E6%8C%87%E5%BC%95_v1.6_%E4%B8%AD.pdf"
+        },
+        {
+          "title": "如何提升植保作业安全",
+          "url": "https://m.uastc.com/repository_zhibao/show/176.html"
+        },
+        {
+          "title": "有机磷农药中毒",
+          "url": "https://www.hunan.gov.cn/hnszf/xxgk/yjgl/yjzs/201301/t20130108_4694785.html"
+        }
+      ]
+    },
+    {
+      "questionId": "q36",
+      "number": 35,
+      "prompt": "关于农业无人机，下列说法错误的是（）",
+      "correctOptionKey": "",
+      "explanation": "概念题不要把“效率高、自动化程度高”理解成“任何场景都能脱离人操作”。DJI 农业无人机确实具备自动规划、喷洒和播撒能力，但仍要求飞手保持监控、预留返航和绕障高度、在异常情况下人工接管，并在适合的农业场景中使用。",
+      "references": [
+        {
+          "title": "DJI AGRAS T40/T20P 用户手册 v1.8",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20240201/T40_T20P_%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C_%E4%B8%AD_v1.8.pdf"
+        },
+        {
+          "title": "DJI AGRAS T25 产品页",
+          "url": "https://ag.dji.com/t25"
+        },
+        {
+          "title": "无人驾驶航空器飞行管理暂行条例",
+          "url": "https://www.gov.cn/zhengce/content/202306/content_6888799.htm"
+        }
+      ]
+    },
+    {
+      "questionId": "q37",
+      "number": 36,
+      "prompt": "飞行器开启返航，正确操作是()返航按钮",
+      "correctOptionKey": "",
+      "explanation": "返航题重点看三个动作：如何触发、返航中还能否人工干预、以及返航高度是否提前设置。DJI 手册写明长按返航键可启动智能返航、短按一次可取消，返航过程中仍可通过遥控器控制高度与速度；同时若视觉或雷达工作条件不满足，返航并不等于一定会自动绕障。",
+      "references": [
+        {
+          "title": "DJI AGRAS T40/T20P 用户手册 v1.8",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20240201/T40_T20P_%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C_%E4%B8%AD_v1.8.pdf"
+        },
+        {
+          "title": "DJI AGRAS T40/T20P 免责声明和安全操作指引 v1.6",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20220419/T40_T20P_%E5%85%8D%E8%B4%A3%E5%A3%B0%E6%98%8E%E5%92%8C%E5%AE%89%E5%85%A8%E6%93%8D%E4%BD%9C%E6%8C%87%E5%BC%95_v1.6_%E4%B8%AD.pdf"
+        }
+      ]
+    },
+    {
+      "questionId": "q38",
+      "number": 37,
+      "prompt": "飞行前检查操作描述错误的是（）",
+      "correctOptionKey": "",
+      "explanation": "飞前检查题本质上是在比较不同隐患对可控性的影响。DJI 官方清单要求检查电池电量、遥控链路、螺旋桨与电机、喷洒系统、视觉系统、GNSS/RTK 状态等；凡是会直接影响起飞、悬停、返航或喷洒系统安全的项目，都不能轻视。",
+      "references": [
+        {
+          "title": "DJI AGRAS T40/T20P 用户手册 v1.8",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20240201/T40_T20P_%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C_%E4%B8%AD_v1.8.pdf"
+        },
+        {
+          "title": "DJI AGRAS T40/T20P 免责声明和安全操作指引 v1.6",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20220419/T40_T20P_%E5%85%8D%E8%B4%A3%E5%A3%B0%E6%98%8E%E5%92%8C%E5%AE%89%E5%85%A8%E6%93%8D%E4%BD%9C%E6%8C%87%E5%BC%95_v1.6_%E4%B8%AD.pdf"
+        }
+      ]
+    },
+    {
+      "questionId": "q39",
+      "number": 38,
+      "prompt": "关于无人机实名登记的操作要求，错误的是（）",
+      "correctOptionKey": "",
+      "explanation": "实名登记题要抓“谁要登记、在哪登记、信息变化后要不要变更”三件事。慧飞对民航要求的梳理写得很清楚：250 克以上无人机要在实名登记系统登记，并在信息变化、遗失、报废时及时变更或注销。",
+      "references": [
+        {
+          "title": "植保无人机合法飞行",
+          "url": "https://m.uastc.com/utc_industry/show/448.html"
+        },
+        {
+          "title": "无人驾驶航空器飞行管理暂行条例",
+          "url": "https://www.gov.cn/zhengce/content/202306/content_6888799.htm"
+        }
+      ]
+    },
+    {
+      "questionId": "q40",
+      "number": 39,
+      "prompt": "航线作业时，做法正确的是（）",
+      "correctOptionKey": "",
+      "explanation": "这一类题的核心是“自动规划能力”和“作业前准备”。DJI 手册写到，航线模式可自动执行任务、实时调节喷洒用量、飞行速度、返航高度等参数；慧飞则强调航线规划适应复杂地形、强度更低，但需要提前测量、标定并规避障碍物。",
+      "references": [
+        {
+          "title": "DJI AGRAS T40/T20P 用户手册 v1.8",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20240201/T40_T20P_%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C_%E4%B8%AD_v1.8.pdf"
+        },
+        {
+          "title": "慧飞植保学堂第二期 | 作业模式运用技巧",
+          "url": "https://m.uastc.com/repository_zhibao/show/136.html"
+        }
+      ]
+    },
+    {
+      "questionId": "q41",
+      "number": 40,
+      "prompt": "关于航线规划作业模式，描述错误的是（）",
+      "correctOptionKey": "",
+      "explanation": "这一类题的核心是“自动规划能力”和“作业前准备”。DJI 手册写到，航线模式可自动执行任务、实时调节喷洒用量、飞行速度、返航高度等参数；慧飞则强调航线规划适应复杂地形、强度更低，但需要提前测量、标定并规避障碍物。",
+      "references": [
+        {
+          "title": "DJI AGRAS T40/T20P 用户手册 v1.8",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20240201/T40_T20P_%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C_%E4%B8%AD_v1.8.pdf"
+        },
+        {
+          "title": "慧飞植保学堂第二期 | 作业模式运用技巧",
+          "url": "https://m.uastc.com/repository_zhibao/show/136.html"
+        }
+      ]
+    },
+    {
+      "questionId": "q42",
+      "number": 41,
+      "prompt": "遥控器（美国手）左侧摇杆向前推，飞行器会做怎样动作（）",
+      "correctOptionKey": "",
+      "explanation": "摇杆题先确定模式，再映射到俯仰、横滚、偏航和油门四个通道。DJI RC Plus 支持美国手、日本手和中国手，用户手册以美国手（Mode 2）为例：右杆前后控制前后飞行，左杆上下控制升降，左杆左右控制偏航。",
+      "references": [
+        {
+          "title": "DJI AGRAS T40/T20P 用户手册 v1.8",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20240201/T40_T20P_%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C_%E4%B8%AD_v1.8.pdf"
+        },
+        {
+          "title": "如何提升植保作业安全",
+          "url": "https://m.uastc.com/repository_zhibao/show/176.html"
+        }
+      ]
+    },
+    {
+      "questionId": "q43",
+      "number": 42,
+      "prompt": "遥控器开机按钮正确操作是()",
+      "correctOptionKey": "",
+      "explanation": "遥控器题优先看官方状态说明，不要靠经验猜。DJI 手册列出了开机方法、对频流程和提示音含义，例如低电量、摇杆不在中位、摇杆校准异常都会触发不同告警；出厂时遥控器与飞行器一般已对频，更换遥控器时才需要重新对频。",
+      "references": [
+        {
+          "title": "DJI AGRAS T40/T20P 用户手册 v1.8",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20240201/T40_T20P_%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C_%E4%B8%AD_v1.8.pdf"
+        }
+      ]
+    },
+    {
+      "questionId": "q44",
+      "number": 43,
+      "prompt": "每天作业完维护工作正确的是（）",
+      "correctOptionKey": "",
+      "explanation": "这题建议回到两套原始资料来复核：一套是 DJI 官方用户手册与安全操作指引，另一套是现行法规或慧飞对法规/作业模式的整理。做题时优先判断题干讨论的是设备能力、操作流程还是法规边界，避免把旧版培训说法、当前法规和厂商功能限制混在一起。",
+      "references": [
+        {
+          "title": "DJI AGRAS T40/T20P 用户手册 v1.8",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20240201/T40_T20P_%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C_%E4%B8%AD_v1.8.pdf"
+        },
+        {
+          "title": "无人驾驶航空器飞行管理暂行条例",
+          "url": "https://www.gov.cn/zhengce/content/202306/content_6888799.htm"
+        },
+        {
+          "title": "植保无人机合法飞行",
+          "url": "https://m.uastc.com/utc_industry/show/448.html"
+        }
+      ]
+    },
+    {
+      "questionId": "q45",
+      "number": 44,
+      "prompt": "电池存储注意事项，描述错误的是（）",
+      "correctOptionKey": "",
+      "explanation": "电池题的高频规则有三条：充电用官方设备、存放保持干燥并避免暴晒/过放、长期存放要定期维护。DJI 电池说明明确写到，超过 7 天会自动放电到约 60% 便于存储，长期存放建议保持在 40%-60%，并且每隔约 3 个月做一次充放电以保持活性。",
+      "references": [
+        {
+          "title": "T40/T20P 智能飞行电池使用说明 v1.0",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20220316/T40T20P%E6%99%BA%E8%83%BD%E9%A3%9E%E8%A1%8C%E7%94%B5%E6%B1%A0%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8Ev1.0.pdf"
+        },
+        {
+          "title": "DJI AGRAS T40/T20P 用户手册 v1.8",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20240201/T40_T20P_%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C_%E4%B8%AD_v1.8.pdf"
+        }
+      ]
+    },
+    {
+      "questionId": "q46",
+      "number": 45,
+      "prompt": "作业过程中发生中毒，以下哪项不是潜在原因（）",
+      "correctOptionKey": "",
+      "explanation": "农药安全题优先看“人要在上风向、防护装备要齐、沾染后及时清洗、运输要人货分离”。DJI 安全指引明确要求用药时人员处于上风向并佩戴防护用具；慧飞还特别强调植保车辆应优先人货分离，未清洗设备放入同车厢并开启内循环会放大暴露风险。",
+      "references": [
+        {
+          "title": "DJI AGRAS T40/T20P 免责声明和安全操作指引 v1.6",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20220419/T40_T20P_%E5%85%8D%E8%B4%A3%E5%A3%B0%E6%98%8E%E5%92%8C%E5%AE%89%E5%85%A8%E6%93%8D%E4%BD%9C%E6%8C%87%E5%BC%95_v1.6_%E4%B8%AD.pdf"
+        },
+        {
+          "title": "如何提升植保作业安全",
+          "url": "https://m.uastc.com/repository_zhibao/show/176.html"
+        },
+        {
+          "title": "有机磷农药中毒",
+          "url": "https://www.hunan.gov.cn/hnszf/xxgk/yjgl/yjzs/201301/t20130108_4694785.html"
+        }
+      ]
+    },
+    {
+      "questionId": "q47",
+      "number": 46,
+      "prompt": "关于无人机为什么要远离军事相关设施与活动，描述最准确的是（）",
+      "correctOptionKey": "",
+      "explanation": "空域题不要只记厂商限飞圈，而要同时看法律和厂商 geofencing。现行《无人驾驶航空器飞行管理暂行条例》对适飞空域、常规农用作业和需申请飞行的情形作了正式规定；慧飞对植保相关禁限飞区域也有汇总，DJI 机场限飞策略则是基于航空安全的产品级限制，但不替代地方临时管制和正式法规。",
+      "references": [
+        {
+          "title": "无人驾驶航空器飞行管理暂行条例",
+          "url": "https://www.gov.cn/zhengce/content/202306/content_6888799.htm"
+        },
+        {
+          "title": "植保无人机合法飞行",
+          "url": "https://m.uastc.com/utc_industry/show/448.html"
+        },
+        {
+          "title": "DJI 大疆创新更新多边形禁飞区策略",
+          "url": "https://www.dji.com/cn/newsroom/news/new-airport-noflyzone"
+        }
+      ]
+    },
+    {
+      "questionId": "q48",
+      "number": 47,
+      "prompt": "以下农业无人机飞行操作符合安全规范的是（）",
+      "correctOptionKey": "",
+      "explanation": "行为判断题尽量回到官方安全底线：远离人群和障碍物、保持视距内控制、不要在道路和广场起降、不要飞越人群上空、不要在酒精或疲劳状态下作业。凡是违反这些底线的做法，即使短时看起来“能完成任务”，也不属于合规安全操作。",
+      "references": [
+        {
+          "title": "DJI AGRAS T40/T20P 免责声明和安全操作指引 v1.6",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20220419/T40_T20P_%E5%85%8D%E8%B4%A3%E5%A3%B0%E6%98%8E%E5%92%8C%E5%AE%89%E5%85%A8%E6%93%8D%E4%BD%9C%E6%8C%87%E5%BC%95_v1.6_%E4%B8%AD.pdf"
+        },
+        {
+          "title": "如何提升植保作业安全",
+          "url": "https://m.uastc.com/repository_zhibao/show/176.html"
+        },
+        {
+          "title": "无人驾驶航空器飞行管理暂行条例",
+          "url": "https://www.gov.cn/zhengce/content/202306/content_6888799.htm"
+        }
+      ]
+    },
+    {
+      "questionId": "q49",
+      "number": 48,
+      "prompt": "关于RTK双天线作用说法错误的是（）",
+      "correctOptionKey": "",
+      "explanation": "RTK 题最容易把三件事混在一起：网络 RTK/移动站提供厘米级定位，机载双天线负责测向定向，而遥控器外接 RTK 模块主要用于更精准地打点规划。DJI 手册明确区分了这几种用途，所以判断时要先分清题干讨论的是“飞行器定位/定向”还是“遥控器打点”。",
+      "references": [
+        {
+          "title": "DJI AGRAS T40/T20P 用户手册 v1.8",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20240201/T40_T20P_%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C_%E4%B8%AD_v1.8.pdf"
+        },
+        {
+          "title": "DJI AGRAS T25 产品页",
+          "url": "https://ag.dji.com/t25"
+        }
+      ]
+    },
+    {
+      "questionId": "q50",
+      "number": 49,
+      "prompt": "下列关于农业无人机喷洒作业描述错误的是（）",
+      "correctOptionKey": "",
+      "explanation": "喷洒题先记三条：配药后过滤再入箱、首次喷洒前校准流量计、作业后及时清洁系统。DJI 手册还特别提醒尽量避免粉剂类农药，配药使用清水并关注药液浓度、喷洒流量、风向风速、温湿度等条件，这些都直接影响喷效和药害风险。",
+      "references": [
+        {
+          "title": "DJI AGRAS T40/T20P 用户手册 v1.8",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20240201/T40_T20P_%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C_%E4%B8%AD_v1.8.pdf"
+        },
+        {
+          "title": "DJI AGRAS T40/T20P 免责声明和安全操作指引 v1.6",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20220419/T40_T20P_%E5%85%8D%E8%B4%A3%E5%A3%B0%E6%98%8E%E5%92%8C%E5%AE%89%E5%85%A8%E6%93%8D%E4%BD%9C%E6%8C%87%E5%BC%95_v1.6_%E4%B8%AD.pdf"
+        },
+        {
+          "title": "有机磷农药中毒",
+          "url": "https://www.hunan.gov.cn/hnszf/xxgk/yjgl/yjzs/201301/t20130108_4694785.html"
+        }
+      ]
+    },
+    {
+      "questionId": "q51",
+      "number": 50,
+      "prompt": "下列哪一项符合无人机安全操作（）",
+      "correctOptionKey": "",
+      "explanation": "行为判断题尽量回到官方安全底线：远离人群和障碍物、保持视距内控制、不要在道路和广场起降、不要飞越人群上空、不要在酒精或疲劳状态下作业。凡是违反这些底线的做法，即使短时看起来“能完成任务”，也不属于合规安全操作。",
+      "references": [
+        {
+          "title": "DJI AGRAS T40/T20P 免责声明和安全操作指引 v1.6",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20220419/T40_T20P_%E5%85%8D%E8%B4%A3%E5%A3%B0%E6%98%8E%E5%92%8C%E5%AE%89%E5%85%A8%E6%93%8D%E4%BD%9C%E6%8C%87%E5%BC%95_v1.6_%E4%B8%AD.pdf"
+        },
+        {
+          "title": "如何提升植保作业安全",
+          "url": "https://m.uastc.com/repository_zhibao/show/176.html"
+        },
+        {
+          "title": "无人驾驶航空器飞行管理暂行条例",
+          "url": "https://www.gov.cn/zhengce/content/202306/content_6888799.htm"
+        }
+      ]
+    },
+    {
+      "questionId": "q52",
+      "number": 51,
+      "prompt": "关于喷洒系统设置，描述错误的是（）",
+      "correctOptionKey": "",
+      "explanation": "喷洒题先记三条：配药后过滤再入箱、首次喷洒前校准流量计、作业后及时清洁系统。DJI 手册还特别提醒尽量避免粉剂类农药，配药使用清水并关注药液浓度、喷洒流量、风向风速、温湿度等条件，这些都直接影响喷效和药害风险。",
+      "references": [
+        {
+          "title": "DJI AGRAS T40/T20P 用户手册 v1.8",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20240201/T40_T20P_%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C_%E4%B8%AD_v1.8.pdf"
+        },
+        {
+          "title": "DJI AGRAS T40/T20P 免责声明和安全操作指引 v1.6",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20220419/T40_T20P_%E5%85%8D%E8%B4%A3%E5%A3%B0%E6%98%8E%E5%92%8C%E5%AE%89%E5%85%A8%E6%93%8D%E4%BD%9C%E6%8C%87%E5%BC%95_v1.6_%E4%B8%AD.pdf"
+        },
+        {
+          "title": "有机磷农药中毒",
+          "url": "https://www.hunan.gov.cn/hnszf/xxgk/yjgl/yjzs/201301/t20130108_4694785.html"
+        }
+      ]
+    },
+    {
+      "questionId": "q53",
+      "number": 52,
+      "prompt": "关于农业无人机各项部件，下列属于异常状态的是（）",
+      "correctOptionKey": "",
+      "explanation": "部件类题最好按照飞前检查清单来做。DJI 官方要求螺旋桨无破损且安装牢固，电机清洁无损，视觉系统清洁完好，喷洒系统无堵塞；凡是裂纹、松动、异物、腐蚀或明显变形，都应按异常状态处理。",
+      "references": [
+        {
+          "title": "DJI AGRAS T40/T20P 用户手册 v1.8",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20240201/T40_T20P_%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C_%E4%B8%AD_v1.8.pdf"
+        },
+        {
+          "title": "DJI AGRAS T40/T20P 免责声明和安全操作指引 v1.6",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20220419/T40_T20P_%E5%85%8D%E8%B4%A3%E5%A3%B0%E6%98%8E%E5%92%8C%E5%AE%89%E5%85%A8%E6%93%8D%E4%BD%9C%E6%8C%87%E5%BC%95_v1.6_%E4%B8%AD.pdf"
+        }
+      ]
+    },
+    {
+      "questionId": "q54",
+      "number": 53,
+      "prompt": "关于智能飞行电池使用描述错误的是（）",
+      "correctOptionKey": "",
+      "explanation": "电池题的高频规则有三条：充电用官方设备、存放保持干燥并避免暴晒/过放、长期存放要定期维护。DJI 电池说明明确写到，超过 7 天会自动放电到约 60% 便于存储，长期存放建议保持在 40%-60%，并且每隔约 3 个月做一次充放电以保持活性。",
+      "references": [
+        {
+          "title": "T40/T20P 智能飞行电池使用说明 v1.0",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20220316/T40T20P%E6%99%BA%E8%83%BD%E9%A3%9E%E8%A1%8C%E7%94%B5%E6%B1%A0%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8Ev1.0.pdf"
+        },
+        {
+          "title": "DJI AGRAS T40/T20P 用户手册 v1.8",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20240201/T40_T20P_%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C_%E4%B8%AD_v1.8.pdf"
+        }
+      ]
+    },
+    {
+      "questionId": "q55",
+      "number": 54,
+      "prompt": "下列关于操作农业无人机禁止行为描述错误的是（）",
+      "correctOptionKey": "",
+      "explanation": "行为判断题尽量回到官方安全底线：远离人群和障碍物、保持视距内控制、不要在道路和广场起降、不要飞越人群上空、不要在酒精或疲劳状态下作业。凡是违反这些底线的做法，即使短时看起来“能完成任务”，也不属于合规安全操作。",
+      "references": [
+        {
+          "title": "DJI AGRAS T40/T20P 免责声明和安全操作指引 v1.6",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20220419/T40_T20P_%E5%85%8D%E8%B4%A3%E5%A3%B0%E6%98%8E%E5%92%8C%E5%AE%89%E5%85%A8%E6%93%8D%E4%BD%9C%E6%8C%87%E5%BC%95_v1.6_%E4%B8%AD.pdf"
+        },
+        {
+          "title": "如何提升植保作业安全",
+          "url": "https://m.uastc.com/repository_zhibao/show/176.html"
+        },
+        {
+          "title": "无人驾驶航空器飞行管理暂行条例",
+          "url": "https://www.gov.cn/zhengce/content/202306/content_6888799.htm"
+        }
+      ]
+    },
+    {
+      "questionId": "q56",
+      "number": 55,
+      "prompt": "起飞前须先开启遥控器再接通飞行器电源；结束飞行后，须先关闭飞行器电源再关闭遥控器，解释错误的是（）",
+      "correctOptionKey": "",
+      "explanation": "飞前检查题本质上是在比较不同隐患对可控性的影响。DJI 官方清单要求检查电池电量、遥控链路、螺旋桨与电机、喷洒系统、视觉系统、GNSS/RTK 状态等；凡是会直接影响起飞、悬停、返航或喷洒系统安全的项目，都不能轻视。",
+      "references": [
+        {
+          "title": "DJI AGRAS T40/T20P 用户手册 v1.8",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20240201/T40_T20P_%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C_%E4%B8%AD_v1.8.pdf"
+        },
+        {
+          "title": "DJI AGRAS T40/T20P 免责声明和安全操作指引 v1.6",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20220419/T40_T20P_%E5%85%8D%E8%B4%A3%E5%A3%B0%E6%98%8E%E5%92%8C%E5%AE%89%E5%85%A8%E6%93%8D%E4%BD%9C%E6%8C%87%E5%BC%95_v1.6_%E4%B8%AD.pdf"
+        }
+      ]
+    },
+    {
+      "questionId": "q57",
+      "number": 56,
+      "prompt": "农业无人机操作人员安全防护注意事项，下面描述错误的是（）",
+      "correctOptionKey": "",
+      "explanation": "农药安全题优先看“人要在上风向、防护装备要齐、沾染后及时清洗、运输要人货分离”。DJI 安全指引明确要求用药时人员处于上风向并佩戴防护用具；慧飞还特别强调植保车辆应优先人货分离，未清洗设备放入同车厢并开启内循环会放大暴露风险。",
+      "references": [
+        {
+          "title": "DJI AGRAS T40/T20P 免责声明和安全操作指引 v1.6",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20220419/T40_T20P_%E5%85%8D%E8%B4%A3%E5%A3%B0%E6%98%8E%E5%92%8C%E5%AE%89%E5%85%A8%E6%93%8D%E4%BD%9C%E6%8C%87%E5%BC%95_v1.6_%E4%B8%AD.pdf"
+        },
+        {
+          "title": "如何提升植保作业安全",
+          "url": "https://m.uastc.com/repository_zhibao/show/176.html"
+        },
+        {
+          "title": "有机磷农药中毒",
+          "url": "https://www.hunan.gov.cn/hnszf/xxgk/yjgl/yjzs/201301/t20130108_4694785.html"
+        }
+      ]
+    },
+    {
+      "questionId": "q58",
+      "number": 57,
+      "prompt": "根据《民用无人机驾驶员管理规定》，植保类无人机属于哪一个分类（）",
+      "correctOptionKey": "",
+      "explanation": "如果题干明确写的是《民用无人机驾驶员管理规定》，那就应按该文件本身的分类表来判断。民航局这份规定在分类表中单列了“Ⅴ 植保类无人机”，所以这类题本质上是法规记忆题，不是按重量区间反推。",
+      "references": [
+        {
+          "title": "民用无人机驾驶员管理规定 PDF",
+          "url": "https://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201705/P020170527593445127625.pdf"
+        },
+        {
+          "title": "植保无人机合法飞行",
+          "url": "https://m.uastc.com/utc_industry/show/448.html"
+        }
+      ]
+    },
+    {
+      "questionId": "q59",
+      "number": 58,
+      "prompt": "关于T系列农业无人机RTK定向功能描述错误的是（）",
+      "correctOptionKey": "",
+      "explanation": "RTK 题最容易把三件事混在一起：网络 RTK/移动站提供厘米级定位，机载双天线负责测向定向，而遥控器外接 RTK 模块主要用于更精准地打点规划。DJI 手册明确区分了这几种用途，所以判断时要先分清题干讨论的是“飞行器定位/定向”还是“遥控器打点”。",
+      "references": [
+        {
+          "title": "DJI AGRAS T40/T20P 用户手册 v1.8",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20240201/T40_T20P_%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C_%E4%B8%AD_v1.8.pdf"
+        },
+        {
+          "title": "DJI AGRAS T25 产品页",
+          "url": "https://ag.dji.com/t25"
+        }
+      ]
+    },
+    {
+      "questionId": "q60",
+      "number": 59,
+      "prompt": "关于T系列农业无人机主界面描述错误的是（）",
+      "correctOptionKey": "",
+      "explanation": "这一类题的核心是“自动规划能力”和“作业前准备”。DJI 手册写到，航线模式可自动执行任务、实时调节喷洒用量、飞行速度、返航高度等参数；慧飞则强调航线规划适应复杂地形、强度更低，但需要提前测量、标定并规避障碍物。",
+      "references": [
+        {
+          "title": "DJI AGRAS T40/T20P 用户手册 v1.8",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20240201/T40_T20P_%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C_%E4%B8%AD_v1.8.pdf"
+        },
+        {
+          "title": "慧飞植保学堂第二期 | 作业模式运用技巧",
+          "url": "https://m.uastc.com/repository_zhibao/show/136.html"
+        }
+      ]
+    },
+    {
+      "questionId": "q61",
+      "number": 60,
+      "prompt": "关于智能飞行电池使用方式，描述错误的是（）",
+      "correctOptionKey": "",
+      "explanation": "电池题的高频规则有三条：充电用官方设备、存放保持干燥并避免暴晒/过放、长期存放要定期维护。DJI 电池说明明确写到，超过 7 天会自动放电到约 60% 便于存储，长期存放建议保持在 40%-60%，并且每隔约 3 个月做一次充放电以保持活性。",
+      "references": [
+        {
+          "title": "T40/T20P 智能飞行电池使用说明 v1.0",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20220316/T40T20P%E6%99%BA%E8%83%BD%E9%A3%9E%E8%A1%8C%E7%94%B5%E6%B1%A0%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8Ev1.0.pdf"
+        },
+        {
+          "title": "DJI AGRAS T40/T20P 用户手册 v1.8",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20240201/T40_T20P_%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C_%E4%B8%AD_v1.8.pdf"
+        }
+      ]
+    },
+    {
+      "questionId": "q62",
+      "number": 61,
+      "prompt": "下列关于农业无人机操作要求，描述错误的是（）",
+      "correctOptionKey": "",
+      "explanation": "概念题不要把“效率高、自动化程度高”理解成“任何场景都能脱离人操作”。DJI 农业无人机确实具备自动规划、喷洒和播撒能力，但仍要求飞手保持监控、预留返航和绕障高度、在异常情况下人工接管，并在适合的农业场景中使用。",
+      "references": [
+        {
+          "title": "DJI AGRAS T40/T20P 用户手册 v1.8",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20240201/T40_T20P_%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C_%E4%B8%AD_v1.8.pdf"
+        },
+        {
+          "title": "DJI AGRAS T25 产品页",
+          "url": "https://ag.dji.com/t25"
+        },
+        {
+          "title": "无人驾驶航空器飞行管理暂行条例",
+          "url": "https://www.gov.cn/zhengce/content/202306/content_6888799.htm"
+        }
+      ]
+    },
+    {
+      "questionId": "q63",
+      "number": 62,
+      "prompt": "每天作业后对农业无人机的清洁，做法错误的是（）",
+      "correctOptionKey": "",
+      "explanation": "这题建议回到两套原始资料来复核：一套是 DJI 官方用户手册与安全操作指引，另一套是现行法规或慧飞对法规/作业模式的整理。做题时优先判断题干讨论的是设备能力、操作流程还是法规边界，避免把旧版培训说法、当前法规和厂商功能限制混在一起。",
+      "references": [
+        {
+          "title": "DJI AGRAS T40/T20P 用户手册 v1.8",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20240201/T40_T20P_%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C_%E4%B8%AD_v1.8.pdf"
+        },
+        {
+          "title": "无人驾驶航空器飞行管理暂行条例",
+          "url": "https://www.gov.cn/zhengce/content/202306/content_6888799.htm"
+        },
+        {
+          "title": "植保无人机合法飞行",
+          "url": "https://m.uastc.com/utc_industry/show/448.html"
+        }
+      ]
+    },
+    {
+      "questionId": "q64",
+      "number": 63,
+      "prompt": "下列关于农业无人机作业后，做法错误的是()",
+      "correctOptionKey": "",
+      "explanation": "这题建议回到两套原始资料来复核：一套是 DJI 官方用户手册与安全操作指引，另一套是现行法规或慧飞对法规/作业模式的整理。做题时优先判断题干讨论的是设备能力、操作流程还是法规边界，避免把旧版培训说法、当前法规和厂商功能限制混在一起。",
+      "references": [
+        {
+          "title": "DJI AGRAS T40/T20P 用户手册 v1.8",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20240201/T40_T20P_%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C_%E4%B8%AD_v1.8.pdf"
+        },
+        {
+          "title": "无人驾驶航空器飞行管理暂行条例",
+          "url": "https://www.gov.cn/zhengce/content/202306/content_6888799.htm"
+        },
+        {
+          "title": "植保无人机合法飞行",
+          "url": "https://m.uastc.com/utc_industry/show/448.html"
+        }
+      ]
+    },
+    {
+      "questionId": "q65",
+      "number": 64,
+      "prompt": "农业无人机操作人员防护，以下说法错误的是（）",
+      "correctOptionKey": "",
+      "explanation": "农药安全题优先看“人要在上风向、防护装备要齐、沾染后及时清洗、运输要人货分离”。DJI 安全指引明确要求用药时人员处于上风向并佩戴防护用具；慧飞还特别强调植保车辆应优先人货分离，未清洗设备放入同车厢并开启内循环会放大暴露风险。",
+      "references": [
+        {
+          "title": "DJI AGRAS T40/T20P 免责声明和安全操作指引 v1.6",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20220419/T40_T20P_%E5%85%8D%E8%B4%A3%E5%A3%B0%E6%98%8E%E5%92%8C%E5%AE%89%E5%85%A8%E6%93%8D%E4%BD%9C%E6%8C%87%E5%BC%95_v1.6_%E4%B8%AD.pdf"
+        },
+        {
+          "title": "如何提升植保作业安全",
+          "url": "https://m.uastc.com/repository_zhibao/show/176.html"
+        },
+        {
+          "title": "有机磷农药中毒",
+          "url": "https://www.hunan.gov.cn/hnszf/xxgk/yjgl/yjzs/201301/t20130108_4694785.html"
+        }
+      ]
+    },
+    {
+      "questionId": "q66",
+      "number": 65,
+      "prompt": "雷达的主要功能，不包括的是（）",
+      "correctOptionKey": "",
+      "explanation": "T 系列的雷达并不是“万能传感器”，它主要服务于定高、地形跟随、障碍物感知和辅助平稳降落。DJI 手册明确写到，双目视觉与有源相控阵雷达共同组成空间感知系统，用于避障和仿地飞行；凡是与喷洒流量、实名登记这类无关概念混在一起的表述，都要警惕。",
+      "references": [
+        {
+          "title": "DJI AGRAS T40/T20P 用户手册 v1.8",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20240201/T40_T20P_%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C_%E4%B8%AD_v1.8.pdf"
+        },
+        {
+          "title": "DJI AGRAS T25 产品页",
+          "url": "https://ag.dji.com/t25"
+        }
+      ]
+    },
+    {
+      "questionId": "q67",
+      "number": 66,
+      "prompt": "关于大疆为什么要在北京及各地机场周边设立禁飞区说法错误的是（）",
+      "correctOptionKey": "",
+      "explanation": "空域题不要只记厂商限飞圈，而要同时看法律和厂商 geofencing。现行《无人驾驶航空器飞行管理暂行条例》对适飞空域、常规农用作业和需申请飞行的情形作了正式规定；慧飞对植保相关禁限飞区域也有汇总，DJI 机场限飞策略则是基于航空安全的产品级限制，但不替代地方临时管制和正式法规。",
+      "references": [
+        {
+          "title": "无人驾驶航空器飞行管理暂行条例",
+          "url": "https://www.gov.cn/zhengce/content/202306/content_6888799.htm"
+        },
+        {
+          "title": "植保无人机合法飞行",
+          "url": "https://m.uastc.com/utc_industry/show/448.html"
+        },
+        {
+          "title": "DJI 大疆创新更新多边形禁飞区策略",
+          "url": "https://www.dji.com/cn/newsroom/news/new-airport-noflyzone"
+        }
+      ]
+    },
+    {
+      "questionId": "q68",
+      "number": 67,
+      "prompt": "下列关于农业无人机作业后维护保养错误的是（）",
+      "correctOptionKey": "",
+      "explanation": "这题建议回到两套原始资料来复核：一套是 DJI 官方用户手册与安全操作指引，另一套是现行法规或慧飞对法规/作业模式的整理。做题时优先判断题干讨论的是设备能力、操作流程还是法规边界，避免把旧版培训说法、当前法规和厂商功能限制混在一起。",
+      "references": [
+        {
+          "title": "DJI AGRAS T40/T20P 用户手册 v1.8",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20240201/T40_T20P_%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C_%E4%B8%AD_v1.8.pdf"
+        },
+        {
+          "title": "无人驾驶航空器飞行管理暂行条例",
+          "url": "https://www.gov.cn/zhengce/content/202306/content_6888799.htm"
+        },
+        {
+          "title": "植保无人机合法飞行",
+          "url": "https://m.uastc.com/utc_industry/show/448.html"
+        }
+      ]
+    },
+    {
+      "questionId": "q69",
+      "number": 68,
+      "prompt": "下列关于农业无人机对频操作说法错误的是（）",
+      "correctOptionKey": "",
+      "explanation": "遥控器题优先看官方状态说明，不要靠经验猜。DJI 手册列出了开机方法、对频流程和提示音含义，例如低电量、摇杆不在中位、摇杆校准异常都会触发不同告警；出厂时遥控器与飞行器一般已对频，更换遥控器时才需要重新对频。",
+      "references": [
+        {
+          "title": "DJI AGRAS T40/T20P 用户手册 v1.8",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20240201/T40_T20P_%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C_%E4%B8%AD_v1.8.pdf"
+        }
+      ]
+    },
+    {
+      "questionId": "q70",
+      "number": 69,
+      "prompt": "关于智能飞行电池维护与保养，做法错误的是（）",
+      "correctOptionKey": "",
+      "explanation": "电池题的高频规则有三条：充电用官方设备、存放保持干燥并避免暴晒/过放、长期存放要定期维护。DJI 电池说明明确写到，超过 7 天会自动放电到约 60% 便于存储，长期存放建议保持在 40%-60%，并且每隔约 3 个月做一次充放电以保持活性。",
+      "references": [
+        {
+          "title": "T40/T20P 智能飞行电池使用说明 v1.0",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20220316/T40T20P%E6%99%BA%E8%83%BD%E9%A3%9E%E8%A1%8C%E7%94%B5%E6%B1%A0%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8Ev1.0.pdf"
+        },
+        {
+          "title": "DJI AGRAS T40/T20P 用户手册 v1.8",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20240201/T40_T20P_%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C_%E4%B8%AD_v1.8.pdf"
+        }
+      ]
+    },
+    {
+      "questionId": "q71",
+      "number": 70,
+      "prompt": "T系列无人机飞行器开机操作流程描述正确的是（）",
+      "correctOptionKey": "",
+      "explanation": "电源顺序题要记住“先遥控器、后飞行器；先飞行器、后遥控器”。DJI 手册明确说明这样做是为了避免遥控信号丢失导致飞行器误触发返航或进入不必要的保护逻辑；停机时也要先等电机停止，再按顺序断电。",
+      "references": [
+        {
+          "title": "DJI AGRAS T40/T20P 用户手册 v1.8",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20240201/T40_T20P_%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C_%E4%B8%AD_v1.8.pdf"
+        },
+        {
+          "title": "DJI AGRAS T40/T20P 免责声明和安全操作指引 v1.6",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20220419/T40_T20P_%E5%85%8D%E8%B4%A3%E5%A3%B0%E6%98%8E%E5%92%8C%E5%AE%89%E5%85%A8%E6%93%8D%E4%BD%9C%E6%8C%87%E5%BC%95_v1.6_%E4%B8%AD.pdf"
+        }
+      ]
+    },
+    {
+      "questionId": "q72",
+      "number": 71,
+      "prompt": "关于喷洒系统作用及使用，说法错误的是（）",
+      "correctOptionKey": "",
+      "explanation": "喷洒题先记三条：配药后过滤再入箱、首次喷洒前校准流量计、作业后及时清洁系统。DJI 手册还特别提醒尽量避免粉剂类农药，配药使用清水并关注药液浓度、喷洒流量、风向风速、温湿度等条件，这些都直接影响喷效和药害风险。",
+      "references": [
+        {
+          "title": "DJI AGRAS T40/T20P 用户手册 v1.8",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20240201/T40_T20P_%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C_%E4%B8%AD_v1.8.pdf"
+        },
+        {
+          "title": "DJI AGRAS T40/T20P 免责声明和安全操作指引 v1.6",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20220419/T40_T20P_%E5%85%8D%E8%B4%A3%E5%A3%B0%E6%98%8E%E5%92%8C%E5%AE%89%E5%85%A8%E6%93%8D%E4%BD%9C%E6%8C%87%E5%BC%95_v1.6_%E4%B8%AD.pdf"
+        },
+        {
+          "title": "有机磷农药中毒",
+          "url": "https://www.hunan.gov.cn/hnszf/xxgk/yjgl/yjzs/201301/t20130108_4694785.html"
+        }
+      ]
+    },
+    {
+      "questionId": "q73",
+      "number": 72,
+      "prompt": "下列关于燃油充电站描述错误的是（）",
+      "correctOptionKey": "",
+      "explanation": "充电站题优先抓“通风、加油、机油、长期存放”四个关键词。D12000iE 说明书要求在开阔通风环境使用，严禁室内或密闭空间、潮湿环境和运行中加油；首次使用前要先加 SJ 10W-40 机油，长期存放还要按说明排空燃油并做保养。",
+      "references": [
+        {
+          "title": "D12000iE 全能变频充电站（RT）使用说明",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20220316/D12000iE%E5%85%A8%E8%83%BD%E5%8F%98%E9%A2%91%E5%85%85%E7%94%B5%E7%AB%99%EF%BC%88RT%EF%BC%89%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E_%E7%AE%80%E4%B8%AD.pdf"
+        },
+        {
+          "title": "D12000iE 全能变频充电站（ZS）使用说明",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20220316/D12000iE%E5%85%A8%E8%83%BD%E5%8F%98%E9%A2%91%E5%85%85%E7%94%B5%E7%AB%99%EF%BC%88ZS%EF%BC%89%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E_%E7%AE%80%E4%B8%AD.pdf"
+        }
+      ]
+    },
+    {
+      "questionId": "q74",
+      "number": 73,
+      "prompt": "关于遥控器RTK高精度定位模块描述错误的是（）",
+      "correctOptionKey": "",
+      "explanation": "RTK 题最容易把三件事混在一起：网络 RTK/移动站提供厘米级定位，机载双天线负责测向定向，而遥控器外接 RTK 模块主要用于更精准地打点规划。DJI 手册明确区分了这几种用途，所以判断时要先分清题干讨论的是“飞行器定位/定向”还是“遥控器打点”。",
+      "references": [
+        {
+          "title": "DJI AGRAS T40/T20P 用户手册 v1.8",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20240201/T40_T20P_%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C_%E4%B8%AD_v1.8.pdf"
+        },
+        {
+          "title": "DJI AGRAS T25 产品页",
+          "url": "https://ag.dji.com/t25"
+        }
+      ]
+    },
+    {
+      "questionId": "q75",
+      "number": 74,
+      "prompt": "如发生农药中毒，下面哪项措施是错误的（）",
+      "correctOptionKey": "",
+      "explanation": "农药安全题优先看“人要在上风向、防护装备要齐、沾染后及时清洗、运输要人货分离”。DJI 安全指引明确要求用药时人员处于上风向并佩戴防护用具；慧飞还特别强调植保车辆应优先人货分离，未清洗设备放入同车厢并开启内循环会放大暴露风险。",
+      "references": [
+        {
+          "title": "DJI AGRAS T40/T20P 免责声明和安全操作指引 v1.6",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20220419/T40_T20P_%E5%85%8D%E8%B4%A3%E5%A3%B0%E6%98%8E%E5%92%8C%E5%AE%89%E5%85%A8%E6%93%8D%E4%BD%9C%E6%8C%87%E5%BC%95_v1.6_%E4%B8%AD.pdf"
+        },
+        {
+          "title": "如何提升植保作业安全",
+          "url": "https://m.uastc.com/repository_zhibao/show/176.html"
+        },
+        {
+          "title": "有机磷农药中毒",
+          "url": "https://www.hunan.gov.cn/hnszf/xxgk/yjgl/yjzs/201301/t20130108_4694785.html"
+        }
+      ]
+    },
+    {
+      "questionId": "q76",
+      "number": 75,
+      "prompt": "农业无人机作业过程中，以下做法正确的是（）",
+      "correctOptionKey": "",
+      "explanation": "作业过程判断题，优先对照官方安全清单：人员上风向、设备与人保持足够安全距离、严禁飞越围观人群和高压线、异常时先停机再接近设备。只要某个选项违背了这些底线，即使看起来“方便”，也不应视为规范做法。",
+      "references": [
+        {
+          "title": "DJI AGRAS T40/T20P 免责声明和安全操作指引 v1.6",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20220419/T40_T20P_%E5%85%8D%E8%B4%A3%E5%A3%B0%E6%98%8E%E5%92%8C%E5%AE%89%E5%85%A8%E6%93%8D%E4%BD%9C%E6%8C%87%E5%BC%95_v1.6_%E4%B8%AD.pdf"
+        },
+        {
+          "title": "如何提升植保作业安全",
+          "url": "https://m.uastc.com/repository_zhibao/show/176.html"
+        }
+      ]
+    },
+    {
+      "questionId": "q77",
+      "number": 76,
+      "prompt": "中暑常见处理方法，错误的是（）",
+      "correctOptionKey": "",
+      "explanation": "中暑处置要点是“迅速脱离高温环境、降温、补液、重症尽快送医”。国家卫生健康委关于高温作业的解读强调要识别先兆与热射病等严重情形，处理上优先转移到阴凉通风处并进行降温，不应继续暴晒或延误就医。",
+      "references": [
+        {
+          "title": "《新型冠状病毒肺炎疫情防控人员防暑降温工作指南》解读",
+          "url": "https://www.nhc.gov.cn/zyjks/c100153/202205/6ad2a3f19ae04d2584072cf823924732.shtml"
+        }
+      ]
+    },
+    {
+      "questionId": "q78",
+      "number": 77,
+      "prompt": "非独立车厢车辆，农业无人机设备转运做法正确的是（）",
+      "correctOptionKey": "",
+      "explanation": "农药安全题优先看“人要在上风向、防护装备要齐、沾染后及时清洗、运输要人货分离”。DJI 安全指引明确要求用药时人员处于上风向并佩戴防护用具；慧飞还特别强调植保车辆应优先人货分离，未清洗设备放入同车厢并开启内循环会放大暴露风险。",
+      "references": [
+        {
+          "title": "DJI AGRAS T40/T20P 免责声明和安全操作指引 v1.6",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20220419/T40_T20P_%E5%85%8D%E8%B4%A3%E5%A3%B0%E6%98%8E%E5%92%8C%E5%AE%89%E5%85%A8%E6%93%8D%E4%BD%9C%E6%8C%87%E5%BC%95_v1.6_%E4%B8%AD.pdf"
+        },
+        {
+          "title": "如何提升植保作业安全",
+          "url": "https://m.uastc.com/repository_zhibao/show/176.html"
+        },
+        {
+          "title": "有机磷农药中毒",
+          "url": "https://www.hunan.gov.cn/hnszf/xxgk/yjgl/yjzs/201301/t20130108_4694785.html"
+        }
+      ]
+    },
+    {
+      "questionId": "q79",
+      "number": 78,
+      "prompt": "植保作业时，下列哪项行为是正确的（）",
+      "correctOptionKey": "",
+      "explanation": "行为判断题尽量回到官方安全底线：远离人群和障碍物、保持视距内控制、不要在道路和广场起降、不要飞越人群上空、不要在酒精或疲劳状态下作业。凡是违反这些底线的做法，即使短时看起来“能完成任务”，也不属于合规安全操作。",
+      "references": [
+        {
+          "title": "DJI AGRAS T40/T20P 免责声明和安全操作指引 v1.6",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20220419/T40_T20P_%E5%85%8D%E8%B4%A3%E5%A3%B0%E6%98%8E%E5%92%8C%E5%AE%89%E5%85%A8%E6%93%8D%E4%BD%9C%E6%8C%87%E5%BC%95_v1.6_%E4%B8%AD.pdf"
+        },
+        {
+          "title": "如何提升植保作业安全",
+          "url": "https://m.uastc.com/repository_zhibao/show/176.html"
+        },
+        {
+          "title": "无人驾驶航空器飞行管理暂行条例",
+          "url": "https://www.gov.cn/zhengce/content/202306/content_6888799.htm"
+        }
+      ]
+    },
+    {
+      "questionId": "q80",
+      "number": 79,
+      "prompt": "农业无人机作业时，操作员应站在什么位置比较合适（）",
+      "correctOptionKey": "",
+      "explanation": "人身伤害题要抓“清空人群、保持距离、选开阔起降点、不要在机头前方操作”几个原则。慧飞安全文章要求与植保无人机保持 5 米以上安全距离、起降点选择空旷少人的地方、作业前清空区域；DJI 手册也要求面朝机尾操作并远离旋转桨叶与人群。",
+      "references": [
+        {
+          "title": "如何提升植保作业安全",
+          "url": "https://m.uastc.com/repository_zhibao/show/176.html"
+        },
+        {
+          "title": "DJI AGRAS T40/T20P 用户手册 v1.8",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20240201/T40_T20P_%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C_%E4%B8%AD_v1.8.pdf"
+        }
+      ]
+    },
+    {
+      "questionId": "q81",
+      "number": 80,
+      "prompt": "农业无人机起飞时有围观群众，应当采取以下什么方式起飞（）",
+      "correctOptionKey": "",
+      "explanation": "人身伤害题要抓“清空人群、保持距离、选开阔起降点、不要在机头前方操作”几个原则。慧飞安全文章要求与植保无人机保持 5 米以上安全距离、起降点选择空旷少人的地方、作业前清空区域；DJI 手册也要求面朝机尾操作并远离旋转桨叶与人群。",
+      "references": [
+        {
+          "title": "如何提升植保作业安全",
+          "url": "https://m.uastc.com/repository_zhibao/show/176.html"
+        },
+        {
+          "title": "DJI AGRAS T40/T20P 用户手册 v1.8",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20240201/T40_T20P_%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C_%E4%B8%AD_v1.8.pdf"
+        }
+      ]
+    },
+    {
+      "questionId": "q82",
+      "number": 81,
+      "prompt": "关于农业无人机电机维护注意事项，描述错误的是（）",
+      "correctOptionKey": "",
+      "explanation": "动力系统的判断标准是“能否安全稳定输出”，而不是“还能不能勉强转”。官方飞前清单要求电机清洁无损、无异物卡滞、桨叶安装正确；出现过载、堵转、过温、异常震动或明显损伤时，都应优先排查并停止继续带病作业。",
+      "references": [
+        {
+          "title": "DJI AGRAS T40/T20P 用户手册 v1.8",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20240201/T40_T20P_%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C_%E4%B8%AD_v1.8.pdf"
+        },
+        {
+          "title": "DJI AGRAS T40/T20P 免责声明和安全操作指引 v1.6",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20220419/T40_T20P_%E5%85%8D%E8%B4%A3%E5%A3%B0%E6%98%8E%E5%92%8C%E5%AE%89%E5%85%A8%E6%93%8D%E4%BD%9C%E6%8C%87%E5%BC%95_v1.6_%E4%B8%AD.pdf"
+        }
+      ]
+    },
+    {
+      "questionId": "q83",
+      "number": 82,
+      "prompt": "以下行为当中，哪一项是安全的（）",
+      "correctOptionKey": "",
+      "explanation": "行为判断题尽量回到官方安全底线：远离人群和障碍物、保持视距内控制、不要在道路和广场起降、不要飞越人群上空、不要在酒精或疲劳状态下作业。凡是违反这些底线的做法，即使短时看起来“能完成任务”，也不属于合规安全操作。",
+      "references": [
+        {
+          "title": "DJI AGRAS T40/T20P 免责声明和安全操作指引 v1.6",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20220419/T40_T20P_%E5%85%8D%E8%B4%A3%E5%A3%B0%E6%98%8E%E5%92%8C%E5%AE%89%E5%85%A8%E6%93%8D%E4%BD%9C%E6%8C%87%E5%BC%95_v1.6_%E4%B8%AD.pdf"
+        },
+        {
+          "title": "如何提升植保作业安全",
+          "url": "https://m.uastc.com/repository_zhibao/show/176.html"
+        },
+        {
+          "title": "无人驾驶航空器飞行管理暂行条例",
+          "url": "https://www.gov.cn/zhengce/content/202306/content_6888799.htm"
+        }
+      ]
+    },
+    {
+      "questionId": "q84",
+      "number": 83,
+      "prompt": "关于药液调配注意事项，描述错误的是（）",
+      "correctOptionKey": "",
+      "explanation": "喷洒题先记三条：配药后过滤再入箱、首次喷洒前校准流量计、作业后及时清洁系统。DJI 手册还特别提醒尽量避免粉剂类农药，配药使用清水并关注药液浓度、喷洒流量、风向风速、温湿度等条件，这些都直接影响喷效和药害风险。",
+      "references": [
+        {
+          "title": "DJI AGRAS T40/T20P 用户手册 v1.8",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20240201/T40_T20P_%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C_%E4%B8%AD_v1.8.pdf"
+        },
+        {
+          "title": "DJI AGRAS T40/T20P 免责声明和安全操作指引 v1.6",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20220419/T40_T20P_%E5%85%8D%E8%B4%A3%E5%A3%B0%E6%98%8E%E5%92%8C%E5%AE%89%E5%85%A8%E6%93%8D%E4%BD%9C%E6%8C%87%E5%BC%95_v1.6_%E4%B8%AD.pdf"
+        },
+        {
+          "title": "有机磷农药中毒",
+          "url": "https://www.hunan.gov.cn/hnszf/xxgk/yjgl/yjzs/201301/t20130108_4694785.html"
+        }
+      ]
+    },
+    {
+      "questionId": "q85",
+      "number": 84,
+      "prompt": "关于无人机动力系统维护操作错误的是（）",
+      "correctOptionKey": "",
+      "explanation": "动力系统的判断标准是“能否安全稳定输出”，而不是“还能不能勉强转”。官方飞前清单要求电机清洁无损、无异物卡滞、桨叶安装正确；出现过载、堵转、过温、异常震动或明显损伤时，都应优先排查并停止继续带病作业。",
+      "references": [
+        {
+          "title": "DJI AGRAS T40/T20P 用户手册 v1.8",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20240201/T40_T20P_%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C_%E4%B8%AD_v1.8.pdf"
+        },
+        {
+          "title": "DJI AGRAS T40/T20P 免责声明和安全操作指引 v1.6",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20220419/T40_T20P_%E5%85%8D%E8%B4%A3%E5%A3%B0%E6%98%8E%E5%92%8C%E5%AE%89%E5%85%A8%E6%93%8D%E4%BD%9C%E6%8C%87%E5%BC%95_v1.6_%E4%B8%AD.pdf"
+        }
+      ]
+    },
+    {
+      "questionId": "q86",
+      "number": 85,
+      "prompt": "下列关于RTK的特性，描述错误的是（）",
+      "correctOptionKey": "",
+      "explanation": "RTK 题最容易把三件事混在一起：网络 RTK/移动站提供厘米级定位，机载双天线负责测向定向，而遥控器外接 RTK 模块主要用于更精准地打点规划。DJI 手册明确区分了这几种用途，所以判断时要先分清题干讨论的是“飞行器定位/定向”还是“遥控器打点”。",
+      "references": [
+        {
+          "title": "DJI AGRAS T40/T20P 用户手册 v1.8",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20240201/T40_T20P_%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C_%E4%B8%AD_v1.8.pdf"
+        },
+        {
+          "title": "DJI AGRAS T25 产品页",
+          "url": "https://ag.dji.com/t25"
+        }
+      ]
+    },
+    {
+      "questionId": "q87",
+      "number": 86,
+      "prompt": "关于智能飞行电池使用行为，描述错误的是（）",
+      "correctOptionKey": "",
+      "explanation": "电池题的高频规则有三条：充电用官方设备、存放保持干燥并避免暴晒/过放、长期存放要定期维护。DJI 电池说明明确写到，超过 7 天会自动放电到约 60% 便于存储，长期存放建议保持在 40%-60%，并且每隔约 3 个月做一次充放电以保持活性。",
+      "references": [
+        {
+          "title": "T40/T20P 智能飞行电池使用说明 v1.0",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20220316/T40T20P%E6%99%BA%E8%83%BD%E9%A3%9E%E8%A1%8C%E7%94%B5%E6%B1%A0%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8Ev1.0.pdf"
+        },
+        {
+          "title": "DJI AGRAS T40/T20P 用户手册 v1.8",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20240201/T40_T20P_%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C_%E4%B8%AD_v1.8.pdf"
+        }
+      ]
+    },
+    {
+      "questionId": "q88",
+      "number": 87,
+      "prompt": "下列关于燃油充电站使用环境注意事项描述错误的是（）",
+      "correctOptionKey": "",
+      "explanation": "充电站题优先抓“通风、加油、机油、长期存放”四个关键词。D12000iE 说明书要求在开阔通风环境使用，严禁室内或密闭空间、潮湿环境和运行中加油；首次使用前要先加 SJ 10W-40 机油，长期存放还要按说明排空燃油并做保养。",
+      "references": [
+        {
+          "title": "D12000iE 全能变频充电站（RT）使用说明",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20220316/D12000iE%E5%85%A8%E8%83%BD%E5%8F%98%E9%A2%91%E5%85%85%E7%94%B5%E7%AB%99%EF%BC%88RT%EF%BC%89%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E_%E7%AE%80%E4%B8%AD.pdf"
+        },
+        {
+          "title": "D12000iE 全能变频充电站（ZS）使用说明",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20220316/D12000iE%E5%85%A8%E8%83%BD%E5%8F%98%E9%A2%91%E5%85%85%E7%94%B5%E7%AB%99%EF%BC%88ZS%EF%BC%89%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E_%E7%AE%80%E4%B8%AD.pdf"
+        }
+      ]
+    },
+    {
+      "questionId": "q89",
+      "number": 88,
+      "prompt": "关于农业无人机描述错误的是（）",
+      "correctOptionKey": "",
+      "explanation": "概念题不要把“效率高、自动化程度高”理解成“任何场景都能脱离人操作”。DJI 农业无人机确实具备自动规划、喷洒和播撒能力，但仍要求飞手保持监控、预留返航和绕障高度、在异常情况下人工接管，并在适合的农业场景中使用。",
+      "references": [
+        {
+          "title": "DJI AGRAS T40/T20P 用户手册 v1.8",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20240201/T40_T20P_%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C_%E4%B8%AD_v1.8.pdf"
+        },
+        {
+          "title": "DJI AGRAS T25 产品页",
+          "url": "https://ag.dji.com/t25"
+        },
+        {
+          "title": "无人驾驶航空器飞行管理暂行条例",
+          "url": "https://www.gov.cn/zhengce/content/202306/content_6888799.htm"
+        }
+      ]
+    },
+    {
+      "questionId": "q90",
+      "number": 89,
+      "prompt": "关于药液调配注意事项，描述正确的是（）",
+      "correctOptionKey": "",
+      "explanation": "喷洒题先记三条：配药后过滤再入箱、首次喷洒前校准流量计、作业后及时清洁系统。DJI 手册还特别提醒尽量避免粉剂类农药，配药使用清水并关注药液浓度、喷洒流量、风向风速、温湿度等条件，这些都直接影响喷效和药害风险。",
+      "references": [
+        {
+          "title": "DJI AGRAS T40/T20P 用户手册 v1.8",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20240201/T40_T20P_%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C_%E4%B8%AD_v1.8.pdf"
+        },
+        {
+          "title": "DJI AGRAS T40/T20P 免责声明和安全操作指引 v1.6",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20220419/T40_T20P_%E5%85%8D%E8%B4%A3%E5%A3%B0%E6%98%8E%E5%92%8C%E5%AE%89%E5%85%A8%E6%93%8D%E4%BD%9C%E6%8C%87%E5%BC%95_v1.6_%E4%B8%AD.pdf"
+        },
+        {
+          "title": "有机磷农药中毒",
+          "url": "https://www.hunan.gov.cn/hnszf/xxgk/yjgl/yjzs/201301/t20130108_4694785.html"
+        }
+      ]
+    },
+    {
+      "questionId": "q91",
+      "number": 90,
+      "prompt": "关于T系列智能飞行电池描述错误的是（）",
+      "correctOptionKey": "",
+      "explanation": "电池题的高频规则有三条：充电用官方设备、存放保持干燥并避免暴晒/过放、长期存放要定期维护。DJI 电池说明明确写到，超过 7 天会自动放电到约 60% 便于存储，长期存放建议保持在 40%-60%，并且每隔约 3 个月做一次充放电以保持活性。",
+      "references": [
+        {
+          "title": "T40/T20P 智能飞行电池使用说明 v1.0",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20220316/T40T20P%E6%99%BA%E8%83%BD%E9%A3%9E%E8%A1%8C%E7%94%B5%E6%B1%A0%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8Ev1.0.pdf"
+        },
+        {
+          "title": "DJI AGRAS T40/T20P 用户手册 v1.8",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20240201/T40_T20P_%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C_%E4%B8%AD_v1.8.pdf"
+        }
+      ]
+    },
+    {
+      "questionId": "q92",
+      "number": 91,
+      "prompt": "下面哪些区域可以进行正常飞行（）",
+      "correctOptionKey": "",
+      "explanation": "空域题不要只记厂商限飞圈，而要同时看法律和厂商 geofencing。现行《无人驾驶航空器飞行管理暂行条例》对适飞空域、常规农用作业和需申请飞行的情形作了正式规定；慧飞对植保相关禁限飞区域也有汇总，DJI 机场限飞策略则是基于航空安全的产品级限制，但不替代地方临时管制和正式法规。",
+      "references": [
+        {
+          "title": "无人驾驶航空器飞行管理暂行条例",
+          "url": "https://www.gov.cn/zhengce/content/202306/content_6888799.htm"
+        },
+        {
+          "title": "植保无人机合法飞行",
+          "url": "https://m.uastc.com/utc_industry/show/448.html"
+        },
+        {
+          "title": "DJI 大疆创新更新多边形禁飞区策略",
+          "url": "https://www.dji.com/cn/newsroom/news/new-airport-noflyzone"
+        }
+      ]
+    },
+    {
+      "questionId": "q93",
+      "number": 92,
+      "prompt": "下列关于无人驾驶航空器飞行管理暂行条例（征求意见稿）描述错误的是（）",
+      "correctOptionKey": "",
+      "explanation": "这题的关键词是“征求意见稿”。需要注意，题库里引用的是旧版征求意见表述，而当前正式生效的是国务院、中央军委于 2023 年 6 月 28 日发布、2024 年 1 月 1 日施行的《无人驾驶航空器飞行管理暂行条例》；复习时要把旧草案和现行正式法规分开。",
+      "references": [
+        {
+          "title": "无人驾驶航空器飞行管理暂行条例",
+          "url": "https://www.gov.cn/zhengce/content/202306/content_6888799.htm"
+        },
+        {
+          "title": "《无人驾驶航空器飞行管理暂行条例》解读",
+          "url": "https://ga.sz.gov.cn/gkmlpt/content/10/10948/mpost_10948384.html"
+        }
+      ]
+    },
+    {
+      "questionId": "q94",
+      "number": 93,
+      "prompt": "下列选项有可能造成农业无人机伤人事故的是()",
+      "correctOptionKey": "",
+      "explanation": "人身伤害题要抓“清空人群、保持距离、选开阔起降点、不要在机头前方操作”几个原则。慧飞安全文章要求与植保无人机保持 5 米以上安全距离、起降点选择空旷少人的地方、作业前清空区域；DJI 手册也要求面朝机尾操作并远离旋转桨叶与人群。",
+      "references": [
+        {
+          "title": "如何提升植保作业安全",
+          "url": "https://m.uastc.com/repository_zhibao/show/176.html"
+        },
+        {
+          "title": "DJI AGRAS T40/T20P 用户手册 v1.8",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20240201/T40_T20P_%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C_%E4%B8%AD_v1.8.pdf"
+        }
+      ]
+    },
+    {
+      "questionId": "q95",
+      "number": 94,
+      "prompt": "关于农业无人机播撒系统作业后维护，描述错误的是（）",
+      "correctOptionKey": "",
+      "explanation": "播撒题要把“支持播撒”与“什么都能随便撒”区分开。DJI AGRAS 系列支持播撒系统并可用于种子、肥料等物料，但具体要看设备配置、物料粒径和校准；作业后应及时清理残留物料、检查传动和甩盘状态，避免残留导致腐蚀、卡滞和下次作业误差。",
+      "references": [
+        {
+          "title": "DJI AGRAS T25 产品页",
+          "url": "https://ag.dji.com/t25"
+        },
+        {
+          "title": "DJI AGRAS T40/T20P 用户手册 v1.8",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20240201/T40_T20P_%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C_%E4%B8%AD_v1.8.pdf"
+        }
+      ]
+    },
+    {
+      "questionId": "q96",
+      "number": 95,
+      "prompt": "下列哪个选项不是禁飞区（）",
+      "correctOptionKey": "",
+      "explanation": "空域题不要只记厂商限飞圈，而要同时看法律和厂商 geofencing。现行《无人驾驶航空器飞行管理暂行条例》对适飞空域、常规农用作业和需申请飞行的情形作了正式规定；慧飞对植保相关禁限飞区域也有汇总，DJI 机场限飞策略则是基于航空安全的产品级限制，但不替代地方临时管制和正式法规。",
+      "references": [
+        {
+          "title": "无人驾驶航空器飞行管理暂行条例",
+          "url": "https://www.gov.cn/zhengce/content/202306/content_6888799.htm"
+        },
+        {
+          "title": "植保无人机合法飞行",
+          "url": "https://m.uastc.com/utc_industry/show/448.html"
+        },
+        {
+          "title": "DJI 大疆创新更新多边形禁飞区策略",
+          "url": "https://www.dji.com/cn/newsroom/news/new-airport-noflyzone"
+        }
+      ]
+    },
+    {
+      "questionId": "q97",
+      "number": 96,
+      "prompt": "作业过程中，下列做法正确的是（）",
+      "correctOptionKey": "",
+      "explanation": "作业过程判断题，优先对照官方安全清单：人员上风向、设备与人保持足够安全距离、严禁飞越围观人群和高压线、异常时先停机再接近设备。只要某个选项违背了这些底线，即使看起来“方便”，也不应视为规范做法。",
+      "references": [
+        {
+          "title": "DJI AGRAS T40/T20P 免责声明和安全操作指引 v1.6",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20220419/T40_T20P_%E5%85%8D%E8%B4%A3%E5%A3%B0%E6%98%8E%E5%92%8C%E5%AE%89%E5%85%A8%E6%93%8D%E4%BD%9C%E6%8C%87%E5%BC%95_v1.6_%E4%B8%AD.pdf"
+        },
+        {
+          "title": "如何提升植保作业安全",
+          "url": "https://m.uastc.com/repository_zhibao/show/176.html"
+        }
+      ]
+    },
+    {
+      "questionId": "q98",
+      "number": 97,
+      "prompt": "不允许无人机在机场周边飞行，说法错误的是（）",
+      "correctOptionKey": "",
+      "explanation": "空域题不要只记厂商限飞圈，而要同时看法律和厂商 geofencing。现行《无人驾驶航空器飞行管理暂行条例》对适飞空域、常规农用作业和需申请飞行的情形作了正式规定；慧飞对植保相关禁限飞区域也有汇总，DJI 机场限飞策略则是基于航空安全的产品级限制，但不替代地方临时管制和正式法规。",
+      "references": [
+        {
+          "title": "无人驾驶航空器飞行管理暂行条例",
+          "url": "https://www.gov.cn/zhengce/content/202306/content_6888799.htm"
+        },
+        {
+          "title": "植保无人机合法飞行",
+          "url": "https://m.uastc.com/utc_industry/show/448.html"
+        },
+        {
+          "title": "DJI 大疆创新更新多边形禁飞区策略",
+          "url": "https://www.dji.com/cn/newsroom/news/new-airport-noflyzone"
+        }
+      ]
+    },
+    {
+      "questionId": "q99",
+      "number": 98,
+      "prompt": "下列关于农业无人机播撒作业描述错误的是（）",
+      "correctOptionKey": "",
+      "explanation": "播撒题要把“支持播撒”与“什么都能随便撒”区分开。DJI AGRAS 系列支持播撒系统并可用于种子、肥料等物料，但具体要看设备配置、物料粒径和校准；作业后应及时清理残留物料、检查传动和甩盘状态，避免残留导致腐蚀、卡滞和下次作业误差。",
+      "references": [
+        {
+          "title": "DJI AGRAS T25 产品页",
+          "url": "https://ag.dji.com/t25"
+        },
+        {
+          "title": "DJI AGRAS T40/T20P 用户手册 v1.8",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20240201/T40_T20P_%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C_%E4%B8%AD_v1.8.pdf"
+        }
+      ]
+    },
+    {
+      "questionId": "q100",
+      "number": 99,
+      "prompt": "以下哪一项属于农业无人机的适飞区域（）",
+      "correctOptionKey": "",
+      "explanation": "空域题不要只记厂商限飞圈，而要同时看法律和厂商 geofencing。现行《无人驾驶航空器飞行管理暂行条例》对适飞空域、常规农用作业和需申请飞行的情形作了正式规定；慧飞对植保相关禁限飞区域也有汇总，DJI 机场限飞策略则是基于航空安全的产品级限制，但不替代地方临时管制和正式法规。",
+      "references": [
+        {
+          "title": "无人驾驶航空器飞行管理暂行条例",
+          "url": "https://www.gov.cn/zhengce/content/202306/content_6888799.htm"
+        },
+        {
+          "title": "植保无人机合法飞行",
+          "url": "https://m.uastc.com/utc_industry/show/448.html"
+        },
+        {
+          "title": "DJI 大疆创新更新多边形禁飞区策略",
+          "url": "https://www.dji.com/cn/newsroom/news/new-airport-noflyzone"
+        }
+      ]
+    },
+    {
+      "questionId": "q101",
+      "number": 100,
+      "prompt": "作业时发现桨叶出现破损，应如何处理()",
+      "correctOptionKey": "",
+      "explanation": "桨叶题属于高风险安全题。DJI 要求每次飞行前检查桨叶是否变形、裂纹、破损、是否有异物以及安装是否牢固；变形或破损要及时更换，调参和部分检修前还要求先拆桨，避免误转造成伤害。",
+      "references": [
+        {
+          "title": "DJI AGRAS T40/T20P 用户手册 v1.8",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20240201/T40_T20P_%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C_%E4%B8%AD_v1.8.pdf"
+        },
+        {
+          "title": "DJI AGRAS T40/T20P 免责声明和安全操作指引 v1.6",
+          "url": "https://dl.djicdn.com/downloads/t40_t20p/20220419/T40_T20P_%E5%85%8D%E8%B4%A3%E5%A3%B0%E6%98%8E%E5%92%8C%E5%AE%89%E5%85%A8%E6%93%8D%E4%BD%9C%E6%8C%87%E5%BC%95_v1.6_%E4%B8%AD.pdf"
+        }
+      ]
+    }
+  ]
+}
