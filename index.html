@@ -6,22 +6,20 @@
   <title>慧飞植保课程练习题库</title>
   <style>
     :root {
-      --bg: #f2ede3;
-      --bg-deep: #e6ded0;
-      --paper: rgba(255, 251, 245, 0.9);
-      --paper-strong: rgba(255, 253, 249, 0.96);
-      --line: rgba(22, 49, 68, 0.1);
-      --line-strong: rgba(22, 49, 68, 0.18);
+      --bg: #f2ede4;
+      --bg-deep: #e8dfcf;
+      --paper: rgba(255, 252, 247, 0.92);
+      --paper-strong: rgba(255, 254, 250, 0.98);
+      --line: rgba(22, 48, 67, 0.1);
+      --line-strong: rgba(22, 48, 67, 0.18);
       --ink: #183244;
-      --muted: #627688;
+      --muted: #65798a;
       --accent: #0b667f;
-      --accent-strong: #084c60;
+      --accent-strong: #084f64;
       --accent-soft: rgba(11, 102, 127, 0.1);
-      --warm: #b86f35;
-      --warm-soft: rgba(184, 111, 53, 0.12);
-      --ok: #2d7a57;
-      --ok-soft: rgba(45, 122, 87, 0.12);
-      --shadow: 0 28px 70px rgba(25, 48, 63, 0.12);
+      --warm: #b96f36;
+      --warm-soft: rgba(185, 111, 54, 0.12);
+      --shadow: 0 30px 70px rgba(24, 46, 61, 0.14);
       --radius-xl: 32px;
       --radius-lg: 24px;
       --radius-md: 18px;
@@ -39,9 +37,9 @@
       margin: 0;
       min-height: 100%;
       background:
-        radial-gradient(circle at top left, rgba(73, 151, 171, 0.16), transparent 34%),
-        radial-gradient(circle at right 18%, rgba(184, 111, 53, 0.12), transparent 24%),
-        linear-gradient(180deg, #edf3f3 0%, var(--bg) 43%, var(--bg-deep) 100%);
+        radial-gradient(circle at top left, rgba(84, 159, 177, 0.16), transparent 34%),
+        radial-gradient(circle at right 18%, rgba(185, 111, 54, 0.12), transparent 24%),
+        linear-gradient(180deg, #edf3f4 0%, var(--bg) 44%, var(--bg-deep) 100%);
       color: var(--ink);
       font-family: var(--body);
     }
@@ -52,15 +50,15 @@
       inset: 0;
       pointer-events: none;
       background:
-        linear-gradient(rgba(255, 255, 255, 0.18), rgba(255, 255, 255, 0.18)),
+        linear-gradient(rgba(255, 255, 255, 0.16), rgba(255, 255, 255, 0.16)),
         repeating-linear-gradient(
           90deg,
           transparent 0,
-          transparent 26px,
-          rgba(24, 50, 68, 0.016) 26px,
-          rgba(24, 50, 68, 0.016) 27px
+          transparent 24px,
+          rgba(24, 50, 68, 0.016) 24px,
+          rgba(24, 50, 68, 0.016) 25px
         );
-      opacity: 0.68;
+      opacity: 0.72;
     }
 
     body::after {
@@ -69,28 +67,23 @@
       inset: auto 0 0;
       height: 28vh;
       pointer-events: none;
-      background: linear-gradient(180deg, rgba(242, 237, 227, 0), rgba(226, 214, 196, 0.75));
+      background: linear-gradient(180deg, rgba(242, 237, 228, 0), rgba(230, 219, 201, 0.72));
     }
 
     button,
-    a,
-    input {
+    a {
       font: inherit;
-    }
-
-    button {
-      cursor: pointer;
     }
 
     .app {
       position: relative;
-      width: min(100%, 520px);
+      width: min(100%, 540px);
       margin: 0 auto;
-      padding: max(16px, env(safe-area-inset-top)) 14px max(22px, env(safe-area-inset-bottom));
+      padding: max(16px, env(safe-area-inset-top)) 14px max(24px, env(safe-area-inset-bottom));
     }
 
     .screen {
-      animation: fade-in 280ms ease-out;
+      animation: fade-in 260ms ease-out;
     }
 
     .panel {
@@ -102,29 +95,29 @@
     }
 
     .intro-screen {
-      min-height: calc(100dvh - max(16px, env(safe-area-inset-top)) - max(22px, env(safe-area-inset-bottom)));
+      min-height: calc(100dvh - max(16px, env(safe-area-inset-top)) - max(24px, env(safe-area-inset-bottom)));
       display: grid;
       align-content: center;
       gap: 16px;
     }
 
-    .hero {
+    .intro-hero {
       position: relative;
       overflow: hidden;
       padding: 24px 22px 22px;
       background:
-        linear-gradient(140deg, rgba(255, 252, 248, 0.98), rgba(236, 243, 244, 0.92));
+        linear-gradient(140deg, rgba(255, 252, 248, 0.98), rgba(236, 243, 244, 0.94));
     }
 
-    .hero::after {
-      content: "PRACTICE ARCHIVE";
+    .intro-hero::after {
+      content: "PRACTICE SET";
       position: absolute;
       right: 18px;
       top: 18px;
       font-size: 11px;
-      font-weight: 700;
-      letter-spacing: 0.22em;
-      color: rgba(11, 102, 127, 0.26);
+      font-weight: 800;
+      letter-spacing: 0.2em;
+      color: rgba(11, 102, 127, 0.24);
     }
 
     .eyebrow {
@@ -141,23 +134,29 @@
       text-transform: uppercase;
     }
 
-    .hero h1 {
+    .intro-hero h1 {
       margin: 14px 0 10px;
       font-family: var(--display);
-      font-size: clamp(2.3rem, 11vw, 4.1rem);
+      font-size: clamp(2.3rem, 11vw, 4rem);
       line-height: 0.92;
       font-weight: 500;
       letter-spacing: -0.03em;
     }
 
-    .hero p {
+    .intro-hero p {
       margin: 0;
       color: var(--muted);
       font-size: 1rem;
-      line-height: 1.78;
+      line-height: 1.76;
     }
 
-    .stat-grid {
+    .intro-meta {
+      padding: 18px;
+      display: grid;
+      gap: 14px;
+    }
+
+    .intro-stats {
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 10px;
@@ -167,12 +166,12 @@
       padding: 14px;
       border-radius: var(--radius-md);
       border: 1px solid var(--line);
-      background: rgba(255, 255, 255, 0.54);
+      background: rgba(255, 255, 255, 0.56);
     }
 
     .stat-card strong {
       display: block;
-      font-size: 1.2rem;
+      font-size: 1.24rem;
       font-weight: 800;
       letter-spacing: -0.03em;
     }
@@ -184,190 +183,86 @@
       font-size: 0.82rem;
     }
 
-    .intro-copy {
-      padding: 18px 18px 20px;
-    }
-
-    .intro-copy h2 {
-      margin: 0;
-      font-size: 1.05rem;
-      font-weight: 800;
-      letter-spacing: -0.02em;
-    }
-
-    .intro-list {
-      display: grid;
-      gap: 10px;
-      margin-top: 14px;
-    }
-
-    .intro-item {
-      display: grid;
-      grid-template-columns: auto 1fr;
-      gap: 12px;
-      align-items: start;
-      padding: 12px 0;
+    .intro-summary {
+      padding: 16px 0 2px;
       border-top: 1px solid rgba(24, 50, 68, 0.08);
-    }
-
-    .intro-item:first-child {
-      border-top: 0;
-      padding-top: 0;
-    }
-
-    .intro-badge {
-      display: inline-grid;
-      place-items: center;
-      width: 30px;
-      height: 30px;
-      border-radius: 999px;
-      background: rgba(24, 50, 68, 0.08);
-      color: var(--accent-strong);
-      font-size: 0.88rem;
-      font-weight: 800;
-    }
-
-    .intro-item strong {
-      display: block;
-      font-size: 0.98rem;
-    }
-
-    .intro-item p {
-      margin: 5px 0 0;
       color: var(--muted);
-      font-size: 0.92rem;
-      line-height: 1.7;
+      font-size: 0.94rem;
+      line-height: 1.76;
     }
 
-    .cta-panel {
-      padding: 18px;
-      display: grid;
-      gap: 10px;
-    }
-
-    .primary-button,
-    .secondary-button,
-    .nav-button {
-      min-height: 54px;
+    .intro-cta {
+      min-height: 56px;
       appearance: none;
-      border-radius: 999px;
-      padding: 0 18px;
-      transition: transform 180ms ease, background-color 180ms ease, border-color 180ms ease, opacity 180ms ease;
-    }
-
-    .primary-button {
       border: 0;
-      background: linear-gradient(135deg, var(--accent) 0%, #1d7e98 100%);
+      border-radius: 999px;
+      background: linear-gradient(135deg, var(--accent) 0%, #1c7d97 100%);
       color: #f4fbfd;
       font-weight: 800;
       letter-spacing: 0.01em;
-      box-shadow: 0 12px 28px rgba(11, 102, 127, 0.24);
+      box-shadow: 0 14px 28px rgba(11, 102, 127, 0.22);
+      transition: transform 180ms ease, opacity 180ms ease;
     }
 
-    .secondary-button,
-    .nav-button {
-      border: 1px solid var(--line-strong);
-      background: rgba(255, 255, 255, 0.7);
-      color: var(--ink);
-      font-weight: 750;
-    }
-
-    .primary-button:hover,
-    .secondary-button:hover,
-    .nav-button:hover {
+    .intro-cta:hover {
       transform: translateY(-1px);
     }
 
-    .primary-button:disabled,
-    .secondary-button:disabled,
-    .nav-button:disabled {
-      cursor: not-allowed;
-      opacity: 0.42;
-      transform: none;
-    }
-
-    .tiny-note {
-      color: var(--muted);
-      font-size: 0.86rem;
-      line-height: 1.6;
+    .intro-note {
       text-align: center;
+      color: var(--muted);
+      font-size: 0.84rem;
+      line-height: 1.6;
     }
 
     .quiz-screen {
+      min-height: calc(100dvh - max(16px, env(safe-area-inset-top)) - max(24px, env(safe-area-inset-bottom)));
       display: grid;
+      align-content: start;
       gap: 14px;
     }
 
-    .topbar {
-      display: grid;
-      gap: 12px;
+    .card-stack {
+      position: relative;
+      padding-top: 14px;
     }
 
-    .topbar-row {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-    }
-
-    .text-button {
-      appearance: none;
-      border: 0;
-      background: transparent;
-      color: var(--muted);
-      padding: 0;
-      font-size: 0.94rem;
-      font-weight: 700;
-    }
-
-    .progress-chip {
-      display: inline-flex;
-      align-items: center;
-      min-height: 34px;
-      padding: 0 12px;
-      border-radius: 999px;
-      background: rgba(255, 255, 255, 0.72);
-      border: 1px solid var(--line);
-      color: var(--accent-strong);
-      font-size: 0.88rem;
-      font-weight: 800;
-    }
-
-    .progress-wrap {
-      padding: 14px 16px;
-    }
-
-    .progress-head {
-      display: flex;
-      justify-content: space-between;
-      gap: 10px;
-      margin-bottom: 10px;
-      color: var(--muted);
-      font-size: 0.88rem;
-      font-weight: 700;
-    }
-
-    .progress-bar {
-      height: 10px;
-      overflow: hidden;
-      border-radius: 999px;
-      background: rgba(24, 50, 68, 0.08);
-    }
-
-    .progress-fill {
+    .card-stack::before,
+    .card-stack::after {
+      content: "";
+      position: absolute;
+      inset: 0 10px auto;
       height: 100%;
-      width: 0;
-      border-radius: inherit;
-      background: linear-gradient(90deg, var(--accent), #62a5b6, var(--warm));
-      transition: width 220ms ease;
+      border-radius: calc(var(--radius-xl) + 2px);
+      background: rgba(255, 255, 255, 0.34);
+      border: 1px solid rgba(24, 50, 68, 0.05);
+      z-index: 0;
+      transform: translateY(-6px) scale(0.985);
     }
 
-    .question-card {
-      padding: 18px 18px 20px;
+    .card-stack::after {
+      inset-inline: 18px;
+      transform: translateY(-12px) scale(0.97);
+      opacity: 0.62;
+    }
+
+    .quiz-card {
+      position: relative;
+      z-index: 1;
+      padding: 20px 18px 18px;
       background: var(--paper-strong);
+      touch-action: pan-y;
     }
 
-    .question-head {
+    .quiz-card.is-slide-next {
+      animation: slide-next 250ms cubic-bezier(.19,.84,.3,1);
+    }
+
+    .quiz-card.is-slide-prev {
+      animation: slide-prev 250ms cubic-bezier(.19,.84,.3,1);
+    }
+
+    .question-meta {
       display: flex;
       align-items: flex-start;
       justify-content: space-between;
@@ -386,32 +281,27 @@
       font-weight: 800;
     }
 
-    .question-type {
+    .question-progress {
       color: var(--muted);
-      font-size: 0.88rem;
+      font-size: 0.86rem;
       font-weight: 700;
       text-align: right;
+      line-height: 1.55;
     }
 
     .question-title {
       margin: 16px 0 0;
       font-family: var(--display);
-      font-size: clamp(1.46rem, 6vw, 2.24rem);
+      font-size: clamp(1.5rem, 6vw, 2.2rem);
       line-height: 1.42;
       font-weight: 500;
       letter-spacing: -0.02em;
     }
 
-    .question-note {
-      margin: 12px 0 0;
-      color: var(--muted);
-      font-size: 0.94rem;
-      line-height: 1.75;
-    }
-
     .options {
       display: grid;
       gap: 12px;
+      margin-top: 20px;
     }
 
     .option {
@@ -420,9 +310,10 @@
       gap: 14px;
       width: 100%;
       padding: 16px;
+      appearance: none;
       border: 1px solid rgba(24, 50, 68, 0.1);
       border-radius: 20px;
-      background: rgba(255, 255, 255, 0.72);
+      background: rgba(255, 255, 255, 0.74);
       color: inherit;
       text-align: left;
       transition: transform 180ms ease, border-color 180ms ease, background-color 180ms ease, box-shadow 180ms ease;
@@ -431,7 +322,7 @@
     .option:hover {
       transform: translateY(-1px);
       border-color: rgba(11, 102, 127, 0.24);
-      box-shadow: 0 14px 30px rgba(18, 47, 66, 0.08);
+      box-shadow: 0 14px 26px rgba(19, 46, 64, 0.08);
     }
 
     .option-key {
@@ -448,13 +339,13 @@
 
     .option-text {
       font-size: 1rem;
-      line-height: 1.64;
+      line-height: 1.66;
     }
 
     .option.is-selected {
-      border-color: rgba(11, 102, 127, 0.32);
+      border-color: rgba(11, 102, 127, 0.34);
       background: rgba(11, 102, 127, 0.11);
-      box-shadow: 0 16px 34px rgba(11, 102, 127, 0.1);
+      box-shadow: 0 16px 30px rgba(11, 102, 127, 0.08);
     }
 
     .option.is-selected .option-key {
@@ -468,11 +359,31 @@
       gap: 12px;
     }
 
+    .nav-button {
+      min-height: 52px;
+      appearance: none;
+      border-radius: 999px;
+      border: 1px solid var(--line-strong);
+      background: rgba(255, 255, 255, 0.72);
+      color: var(--ink);
+      font-weight: 780;
+      transition: transform 180ms ease, opacity 180ms ease, border-color 180ms ease;
+    }
+
+    .nav-button:hover {
+      transform: translateY(-1px);
+    }
+
+    .nav-button:disabled {
+      opacity: 0.42;
+      cursor: not-allowed;
+      transform: none;
+    }
+
     .analysis {
       padding: 18px;
       background:
-        linear-gradient(180deg, rgba(255, 252, 247, 0.98), rgba(243, 247, 248, 0.92));
-      animation: fade-in 220ms ease-out;
+        linear-gradient(180deg, rgba(255, 252, 248, 0.98), rgba(243, 247, 248, 0.92));
     }
 
     .analysis-tag {
@@ -525,7 +436,7 @@
     .reference-link strong {
       display: block;
       font-size: 0.94rem;
-      line-height: 1.55;
+      line-height: 1.56;
     }
 
     .reference-link span {
@@ -544,18 +455,6 @@
       line-height: 1.7;
     }
 
-    .sr-only {
-      position: absolute;
-      width: 1px;
-      height: 1px;
-      padding: 0;
-      margin: -1px;
-      overflow: hidden;
-      clip: rect(0, 0, 0, 0);
-      white-space: nowrap;
-      border: 0;
-    }
-
     @keyframes fade-in {
       from {
         opacity: 0;
@@ -567,17 +466,30 @@
       }
     }
 
-    @media (max-width: 420px) {
-      .hero,
-      .intro-copy,
-      .cta-panel,
-      .progress-wrap,
-      .question-card,
-      .analysis {
-        border-radius: 24px;
+    @keyframes slide-next {
+      from {
+        opacity: 0;
+        transform: translateX(26px) rotate(0.3deg);
       }
+      to {
+        opacity: 1;
+        transform: translateX(0) rotate(0);
+      }
+    }
 
-      .stat-grid {
+    @keyframes slide-prev {
+      from {
+        opacity: 0;
+        transform: translateX(-26px) rotate(-0.3deg);
+      }
+      to {
+        opacity: 1;
+        transform: translateX(0) rotate(0);
+      }
+    }
+
+    @media (max-width: 420px) {
+      .intro-stats {
         grid-template-columns: 1fr;
       }
     }
@@ -596,83 +508,43 @@
 <body>
   <div class="app">
     <section class="screen intro-screen" id="introScreen">
-      <article class="hero panel">
-        <div class="eyebrow">Mobile Learning Set</div>
+      <article class="intro-hero panel">
+        <div class="eyebrow">Mobile Practice</div>
         <h1>慧飞植保课程<br />练习题库</h1>
-        <p>面向移动端重构的练习页面。先建立整体认知，再进入正式答题；每次选择后，页面会在当前题目下方立即展开该题的学习解析与出处链接。</p>
+        <p>围绕公开题库重做的移动端练习页。首页只负责建立整体认知，进入答题后切换为单题卡片视图，避免在每一题重复首页信息。</p>
       </article>
 
-      <section class="stat-grid">
-        <article class="stat-card panel">
-          <strong id="introTotal">0</strong>
-          <span>题目总数</span>
-        </article>
-        <article class="stat-card panel">
-          <strong id="introAnswered">0</strong>
-          <span>已作答</span>
-        </article>
-        <article class="stat-card panel">
-          <strong id="introProgress">0%</strong>
-          <span>当前进度</span>
-        </article>
-      </section>
-
-      <section class="intro-copy panel">
-        <h2>使用方式</h2>
-        <div class="intro-list">
-          <div class="intro-item">
-            <div class="intro-badge">1</div>
-            <div>
-              <strong>先快速浏览，再进入答题</strong>
-              <p>第一页只保留必要说明，避免一上来就被控制项和杂讯打断注意力。</p>
-            </div>
-          </div>
-          <div class="intro-item">
-            <div class="intro-badge">2</div>
-            <div>
-              <strong>一题一屏，专注完成当前判断</strong>
-              <p>正式答题页从上到下只保留题目、选项、上下题按钮和解析区，减少来回视线跳跃。</p>
-            </div>
-          </div>
-          <div class="intro-item">
-            <div class="intro-badge">3</div>
-            <div>
-              <strong>选择后立刻看到学习解析</strong>
-              <p>当前版本优先提供知识点和权威出处，不直接展示标准答案键，适合复习理解而不是死记。</p>
-            </div>
-          </div>
+      <section class="intro-meta panel">
+        <div class="intro-stats">
+          <article class="stat-card">
+            <strong id="introTotal">0</strong>
+            <span>题目总数</span>
+          </article>
+          <article class="stat-card">
+            <strong id="introAnswered">0</strong>
+            <span>已作答</span>
+          </article>
+          <article class="stat-card">
+            <strong id="introProgress">0%</strong>
+            <span>完成进度</span>
+          </article>
         </div>
-      </section>
 
-      <section class="cta-panel panel">
-        <button type="button" class="primary-button" id="enterQuizButton">进入答题</button>
-        <button type="button" class="secondary-button" id="resetProgressButton">清空当前进度</button>
-        <div class="tiny-note" id="introHint">作答记录会自动保存在当前浏览器中。</div>
+        <div class="intro-summary" id="introSummary">
+          当前练习页优先提供作答后的知识点解析和出处链接，不在答题页重复显示首页说明。进入后可用按钮切题，也可左右滑动卡片切换题目。
+        </div>
+
+        <button type="button" class="intro-cta" id="enterQuizButton">进入答题</button>
+        <div class="intro-note">作答进度会保存在当前浏览器中，再次打开可以继续练习。</div>
       </section>
     </section>
 
     <section class="screen quiz-screen" id="quizScreen" hidden>
-      <div class="topbar">
-        <div class="topbar-row">
-          <button type="button" class="text-button" id="backToIntroButton">返回简介</button>
-          <div class="progress-chip" id="progressChip">0 / 0</div>
-        </div>
-        <section class="progress-wrap panel" aria-label="答题进度">
-          <div class="progress-head">
-            <span id="progressLabel">已完成 0 题</span>
-            <span id="questionPosition">第 0 / 0 题</span>
-          </div>
-          <div class="progress-bar" aria-hidden="true">
-            <div class="progress-fill" id="progressFill"></div>
-          </div>
-        </section>
+      <div class="card-stack">
+        <article class="quiz-card panel" id="quizCard">
+          <div class="empty-state">正在加载题目…</div>
+        </article>
       </div>
-
-      <article class="question-card panel" id="questionCard">
-        <div class="empty-state">正在加载题目…</div>
-      </article>
-
-      <section class="options" id="optionsRoot" aria-label="选项列表"></section>
 
       <div class="nav-row">
         <button type="button" class="nav-button" id="prevButton">上一题</button>
@@ -687,7 +559,7 @@
   <script>
     (function () {
       const dataset = window.QUIZ_DATA;
-      const storageKey = "wjx-mobile-practice-progress-v2";
+      const storageKey = "wjx-mobile-practice-progress-v3";
 
       if (!dataset || !Array.isArray(dataset.questions) || !dataset.questions.length) {
         document.body.innerHTML = "<div class='app'><div class='empty-state panel'>题库数据未加载成功。</div></div>";
@@ -697,8 +569,11 @@
       const firstQuestionId = dataset.questions[0].questionId;
       const state = {
         screen: "intro",
+        motion: "",
         store: loadStore(),
-        currentId: firstQuestionId
+        currentId: firstQuestionId,
+        touchStartX: 0,
+        touchStartY: 0
       };
 
       const el = {
@@ -707,16 +582,9 @@
         introTotal: document.getElementById("introTotal"),
         introAnswered: document.getElementById("introAnswered"),
         introProgress: document.getElementById("introProgress"),
-        introHint: document.getElementById("introHint"),
+        introSummary: document.getElementById("introSummary"),
         enterQuizButton: document.getElementById("enterQuizButton"),
-        resetProgressButton: document.getElementById("resetProgressButton"),
-        backToIntroButton: document.getElementById("backToIntroButton"),
-        progressChip: document.getElementById("progressChip"),
-        progressLabel: document.getElementById("progressLabel"),
-        questionPosition: document.getElementById("questionPosition"),
-        progressFill: document.getElementById("progressFill"),
-        questionCard: document.getElementById("questionCard"),
-        optionsRoot: document.getElementById("optionsRoot"),
+        quizCard: document.getElementById("quizCard"),
         prevButton: document.getElementById("prevButton"),
         nextButton: document.getElementById("nextButton"),
         analysisPanel: document.getElementById("analysisPanel")
@@ -735,17 +603,9 @@
           if (!raw) {
             return { answers: {}, lastQuestionId: firstQuestionId };
           }
-
-          if (raw.answers && typeof raw.answers === "object") {
-            return {
-              answers: raw.answers,
-              lastQuestionId: raw.lastQuestionId || firstQuestionId
-            };
-          }
-
           return {
-            answers: raw,
-            lastQuestionId: firstQuestionId
+            answers: raw.answers && typeof raw.answers === "object" ? raw.answers : {},
+            lastQuestionId: raw.lastQuestionId || firstQuestionId
           };
         } catch (error) {
           return { answers: {}, lastQuestionId: firstQuestionId };
@@ -754,52 +614,6 @@
 
       function saveStore() {
         localStorage.setItem(storageKey, JSON.stringify(state.store));
-      }
-
-      function bindEvents() {
-        el.enterQuizButton.addEventListener("click", () => {
-          state.screen = "quiz";
-          state.currentId = state.store.lastQuestionId && hasQuestion(state.store.lastQuestionId)
-            ? state.store.lastQuestionId
-            : firstQuestionId;
-          render();
-          window.scrollTo({ top: 0, behavior: "smooth" });
-        });
-
-        el.backToIntroButton.addEventListener("click", () => {
-          state.screen = "intro";
-          render();
-          window.scrollTo({ top: 0, behavior: "smooth" });
-        });
-
-        el.resetProgressButton.addEventListener("click", () => {
-          state.store = { answers: {}, lastQuestionId: firstQuestionId };
-          state.currentId = firstQuestionId;
-          saveStore();
-          render();
-        });
-
-        el.prevButton.addEventListener("click", () => {
-          const index = getCurrentIndex();
-          if (index > 0) {
-            state.currentId = dataset.questions[index - 1].questionId;
-            state.store.lastQuestionId = state.currentId;
-            saveStore();
-            render();
-            window.scrollTo({ top: 0, behavior: "smooth" });
-          }
-        });
-
-        el.nextButton.addEventListener("click", () => {
-          const index = getCurrentIndex();
-          if (index < dataset.questions.length - 1) {
-            state.currentId = dataset.questions[index + 1].questionId;
-            state.store.lastQuestionId = state.currentId;
-            saveStore();
-            render();
-            window.scrollTo({ top: 0, behavior: "smooth" });
-          }
-        });
       }
 
       function hasQuestion(questionId) {
@@ -822,6 +636,64 @@
         return dataset.questions[getCurrentIndex()] || dataset.questions[0];
       }
 
+      function bindEvents() {
+        el.enterQuizButton.addEventListener("click", () => {
+          state.screen = "quiz";
+          state.currentId = state.store.lastQuestionId && hasQuestion(state.store.lastQuestionId)
+            ? state.store.lastQuestionId
+            : firstQuestionId;
+          state.motion = "";
+          render();
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+
+        el.prevButton.addEventListener("click", () => {
+          navigate(-1, "prev");
+        });
+
+        el.nextButton.addEventListener("click", () => {
+          navigate(1, "next");
+        });
+
+        el.quizCard.addEventListener("touchstart", (event) => {
+          const touch = event.changedTouches[0];
+          state.touchStartX = touch.clientX;
+          state.touchStartY = touch.clientY;
+        }, { passive: true });
+
+        el.quizCard.addEventListener("touchend", (event) => {
+          const touch = event.changedTouches[0];
+          const deltaX = touch.clientX - state.touchStartX;
+          const deltaY = touch.clientY - state.touchStartY;
+
+          if (Math.abs(deltaX) < 56 || Math.abs(deltaX) < Math.abs(deltaY)) {
+            return;
+          }
+
+          if (deltaX < 0) {
+            navigate(1, "next");
+          } else {
+            navigate(-1, "prev");
+          }
+        }, { passive: true });
+      }
+
+      function navigate(step, motion) {
+        const index = getCurrentIndex();
+        const nextIndex = index + step;
+
+        if (nextIndex < 0 || nextIndex >= dataset.questions.length) {
+          return;
+        }
+
+        state.currentId = dataset.questions[nextIndex].questionId;
+        state.store.lastQuestionId = state.currentId;
+        state.motion = motion;
+        saveStore();
+        render();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+
       function render() {
         const answeredCount = getAnsweredCount();
         const progressPercent = Math.round((answeredCount / dataset.questionCount) * 100);
@@ -830,64 +702,64 @@
         el.introAnswered.textContent = String(answeredCount);
         el.introProgress.textContent = progressPercent + "%";
         el.enterQuizButton.textContent = answeredCount > 0 ? "继续答题" : "进入答题";
-
-        const currentQuestion = getCurrentQuestion();
-        const currentProgress = getProgress(currentQuestion.questionId);
-
-        el.introHint.textContent = answeredCount > 0
-          ? "已为你保留答题进度，可继续从上次停留的题目进入。"
-          : "作答记录会自动保存在当前浏览器中。";
+        el.introSummary.textContent = answeredCount > 0
+          ? "已为你保留做题进度。进入后将直接回到上次停留的题目，并继续使用单题卡片方式答题。"
+          : "进入后将切换为单题卡片布局，只显示题目、选项、切题按钮和作答后的答案解析。";
 
         el.introScreen.hidden = state.screen !== "intro";
         el.quizScreen.hidden = state.screen !== "quiz";
 
         if (state.screen === "quiz") {
-          renderQuiz(currentQuestion, currentProgress, answeredCount, progressPercent);
+          renderQuiz();
         }
       }
 
-      function renderQuiz(question, questionProgress, answeredCount, progressPercent) {
+      function renderQuiz() {
+        const question = getCurrentQuestion();
+        const questionProgress = getProgress(question.questionId);
         const index = getCurrentIndex();
+        const answeredCount = getAnsweredCount();
 
-        el.progressChip.textContent = answeredCount + " / " + dataset.questionCount;
-        el.progressLabel.textContent = "已完成 " + answeredCount + " 题";
-        el.questionPosition.textContent = "第 " + (index + 1) + " / " + dataset.questionCount + " 题";
-        el.progressFill.style.width = progressPercent + "%";
+        const motionClass = state.motion === "next"
+          ? "is-slide-next"
+          : state.motion === "prev"
+            ? "is-slide-prev"
+            : "";
 
-        el.questionCard.innerHTML = `
-          <div class="question-head">
+        el.quizCard.className = "quiz-card panel " + motionClass;
+        el.quizCard.innerHTML = `
+          <div class="question-meta">
             <div class="question-pill">第 ${question.number} 题</div>
-            <div class="question-type">单选题</div>
+            <div class="question-progress">
+              <div>${index + 1} / ${dataset.questionCount}</div>
+              <div>已作答 ${answeredCount} 题</div>
+            </div>
           </div>
           <h2 class="question-title">${escapeHtml(question.prompt)}</h2>
-          <p class="question-note">先完成你的判断，再看下方解析。导航按钮始终固定在选项之后，减少移动端来回滚动。</p>
+          <div class="options">
+            ${question.options.map((option) => {
+              const selected = questionProgress.selectedKey === option.key;
+              return `
+                <button type="button" class="option${selected ? " is-selected" : ""}" data-option-key="${option.key}">
+                  <span class="option-key">${option.key}</span>
+                  <span class="option-text">${escapeHtml(option.text)}</span>
+                </button>
+              `;
+            }).join("")}
+          </div>
         `;
 
-        el.optionsRoot.innerHTML = question.options.map((option) => {
-          const selected = questionProgress.selectedKey === option.key;
-          return `
-            <button type="button" class="option${selected ? " is-selected" : ""}" data-option-key="${option.key}">
-              <span class="option-key">${option.key}</span>
-              <span class="option-text">${escapeHtml(option.text)}</span>
-            </button>
-          `;
-        }).join("");
-
-        el.optionsRoot.querySelectorAll("[data-option-key]").forEach((button) => {
+        el.quizCard.querySelectorAll("[data-option-key]").forEach((button) => {
           button.addEventListener("click", () => {
             state.store.answers[question.questionId] = {
-              ...getProgress(question.questionId),
               selectedKey: button.dataset.optionKey
             };
             state.store.lastQuestionId = question.questionId;
+            state.motion = "";
             saveStore();
             render();
-
             requestAnimationFrame(() => {
-              el.analysisPanel.scrollIntoView({
-                behavior: "smooth",
-                block: "nearest"
-              });
+              el.analysisPanel.scrollIntoView({ behavior: "smooth", block: "nearest" });
             });
           });
         });
@@ -896,6 +768,7 @@
         el.nextButton.disabled = index === dataset.questions.length - 1;
 
         renderAnalysis(question, getProgress(question.questionId));
+        state.motion = "";
       }
 
       function renderAnalysis(question, questionProgress) {
@@ -911,10 +784,10 @@
 
         el.analysisPanel.hidden = false;
         el.analysisPanel.innerHTML = `
-          <div class="analysis-tag">已记录你的选择 ${escapeHtml(questionProgress.selectedKey)}</div>
+          <div class="analysis-tag">已选择 ${escapeHtml(questionProgress.selectedKey)}</div>
           <h3>答案解析</h3>
           <p>${explanation}</p>
-          <p><strong>说明：</strong>当前页面优先提供学习解析和参考出处，不直接展示标准答案键。</p>
+          <p><strong>说明：</strong>当前卡片页只呈现做题本身和学习解析，不重复首页介绍内容。</p>
           ${renderReferences(question.references)}
         `;
       }
